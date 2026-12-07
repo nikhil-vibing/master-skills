@@ -1,9 +1,8 @@
-# Master Skills
+# Creative Studio Skills
 
-**42 Agent Skills for Claude, built on the documented methods of the best practitioners in product design, branding, advertising, content, strategy and research.**
+**Agent Skills for Claude, built on the documented methods of the best practitioners in product design, branding, advertising, content, strategy and research.**
 
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
-[![Skills: 42](https://img.shields.io/badge/skills-42-2f6feb.svg)](#skill-catalog)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Validate skills](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml)
 
 Each skill packages a way of working that a field has already proven: the people who mastered it, the patterns they share, and the checks that separate considered work from generic output. Claude reads only a skill's short description until a request calls for it, so you can install a whole category and pay almost nothing until a skill is actually used.
@@ -146,15 +145,15 @@ Add this repository as a plugin marketplace, then install the categories you wan
 ```
 
 <!-- plugins:start -->
-| Plugin | Category | Skills |
-| --- | --- | ---: |
-| `product-design` | Product & UX Design | 12 |
-| `design-workflow` | Design Workflow & Handoff | 4 |
-| `brand-identity` | Brand Identity & Art Direction | 5 |
-| `advertising` | Advertising & Creative | 6 |
-| `content-writing` | Content & Copywriting | 8 |
-| `strategy-growth` | Strategy & Growth | 3 |
-| `research-learning` | Research & Learning | 4 |
+| Plugin | Category | Install |
+| --- | --- | --- |
+| `product-design` | Product & UX Design | `/plugin install product-design@master-skills` |
+| `design-workflow` | Design Workflow & Handoff | `/plugin install design-workflow@master-skills` |
+| `brand-identity` | Brand Identity & Art Direction | `/plugin install brand-identity@master-skills` |
+| `advertising` | Advertising & Creative | `/plugin install advertising@master-skills` |
+| `content-writing` | Content & Copywriting | `/plugin install content-writing@master-skills` |
+| `strategy-growth` | Strategy & Growth | `/plugin install strategy-growth@master-skills` |
+| `research-learning` | Research & Learning | `/plugin install research-learning@master-skills` |
 <!-- plugins:end -->
 
 To get new and updated skills later, run `/plugin marketplace update master-skills`.
@@ -251,15 +250,13 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 
 ## License and attribution
 
-Except where noted below, everything in this repository is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](LICENSE) (CC BY-NC 4.0).
+Except where noted below, everything in this repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Nikhil Tharwal. Contributions are accepted under the same licence.
 
-You may use, share and adapt these skills for non-commercial purposes, as long as you give credit:
+You can use, copy, modify, share and sell these skills, in personal or commercial work, as long as you keep the copyright and licence notice with any copy or substantial portion. If you share or build on them, a credit is appreciated:
 
 > Made by Nikhil Tharwal ([github.com/nikhil-vibing](https://github.com/nikhil-vibing))
 
-Commercial use, including selling the skills or anything built from them, requires written permission from the author. To ask, reach out through [github.com/nikhil-vibing](https://github.com/nikhil-vibing).
-
-**Exception:** [`skills/advertising/creative-director`](skills/advertising/creative-director/) was created by Serge Shima ([smixs/creative-director-skill](https://github.com/smixs/creative-director-skill)) and is licensed under [CC BY 4.0](skills/advertising/creative-director/LICENSE). It is included here in collaboration with Nikhil Tharwal, and its own licence and notice apply.
+**Exception:** [`skills/advertising/creative-director`](skills/advertising/creative-director/) was created by Serge Shima ([smixs/creative-director-skill](https://github.com/smixs/creative-director-skill)) and is licensed under [CC BY 4.0](skills/advertising/creative-director/LICENSE), not MIT. It is included here in collaboration with Nikhil Tharwal. Its own licence and notice apply, and reuse must credit Serge Shima.
 
 The skills study and cite the published work of many designers, art directors, writers, researchers and strategists, who are named inside each skill. Their methods remain theirs.
 

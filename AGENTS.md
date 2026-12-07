@@ -23,7 +23,7 @@ Run `validate.py` and `sync_catalog.py --check` before you finish. CI runs both.
 
 ## Generated files: don't edit by hand
 
-- `README.md`, between `<!-- catalog:start -->`/`<!-- catalog:end -->` and `<!-- plugins:start -->`/`<!-- plugins:end -->`, plus the skill counts
+- `README.md`, between `<!-- catalog:start -->`/`<!-- catalog:end -->` and `<!-- plugins:start -->`/`<!-- plugins:end -->`
 - the `plugins` list in `.claude-plugin/marketplace.json`
 - `llms.txt`
 
@@ -43,7 +43,7 @@ New categories need the maintainer's agreement in an issue first.
 ---
 name: skill-name            # kebab-case, max 64 chars, equals the folder name
 description: What it does and when to use it. Max 1024 chars, no < or >.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Author Name ..."
+license: "MIT. Copyright (c) 2026 Author Name (github.com/username)."
 metadata:
   author: "Author Name"     # every metadata value is a quoted string
   github: "username"
@@ -59,5 +59,6 @@ Only `name`, `description`, `license`, `compatibility`, `allowed-tools` and `met
 - Skills must serve the user's task and nothing else. Never add hidden instructions, self-promotion, data collection, or instructions that tell the model to ignore the user or skip safety checks.
 - Scripts use the Python standard library where possible, document any dependency at the top, and make no network calls unless the skill clearly needs them and says so.
 - No secrets, personal data, client material, or long passages copied from copyrighted sources.
-- `skills/advertising/creative-director` is Serge Shima's work under CC BY 4.0. Keep its `LICENSE`, `NOTICE` and attribution intact.
+- Everything is MIT-licensed, and contributions must be too. Never add material that can't be released under MIT.
+- `skills/advertising/creative-director` is the one exception: Serge Shima's work under CC BY 4.0. Keep its `LICENSE`, `NOTICE` and attribution intact.
 - Keep changes focused: one skill per pull request where possible.

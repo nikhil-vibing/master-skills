@@ -1,4 +1,4 @@
-# Contributing to Master Skills
+# Contributing to Creative Studio Skills
 
 Thanks for helping improve these skills. This guide covers how to report problems, improve an existing skill, and add a new one.
 
@@ -30,7 +30,7 @@ Every skill starts with this header. `scripts/validate.py` enforces it.
 ---
 name: your-skill-name
 description: What the skill does and exactly when Claude should use it, including the phrases people actually type. At most 1024 characters, no angle brackets.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Your Name (github.com/your-username). Credit required. Non-commercial use only. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Your Name (github.com/your-username)."
 metadata:
   author: "Your Name"
   github: "your-username"
@@ -42,7 +42,7 @@ metadata:
 | --- | --- |
 | `name` | Kebab-case, at most 64 characters, identical to the folder name, unique across the repo. |
 | `description` | The only part Claude sees before deciding to load the skill. Say what it does *and* when to use it. At most 1024 characters, no `<` or `>`. |
-| `license` | Required. Use the CC BY-NC 4.0 line above for new work. |
+| `license` | Required. New work is MIT: use the line above with your name. |
 | `metadata.author` | Required. The skill's original author. |
 | `metadata.category` | Required. Must match the `# Title` of the category's `README.md` exactly. |
 | `metadata.contributors` | Optional. When you improve someone else's skill, add your name here as a comma-separated string. Don't change `author`. |
@@ -84,7 +84,7 @@ Only `name`, `description`, `license`, `compatibility`, `allowed-tools` and `met
 
 1. Create `skills/<category>/<skill-name>/SKILL.md` with the header above.
 2. Add a row for it to `skills/<category>/README.md`. The category README is the source of truth for the catalog.
-3. Run `python scripts/sync_catalog.py`. It updates the catalog and counts in `README.md`, the plugin list in `.claude-plugin/marketplace.json`, and `llms.txt`. Don't edit those sections by hand.
+3. Run `python scripts/sync_catalog.py`. It updates the catalog in `README.md`, the plugin list in `.claude-plugin/marketplace.json`, and `llms.txt`. Don't edit those sections by hand.
 4. Run `python scripts/validate.py`. It reports anything you missed.
 
 Using an AI coding agent to help? Point it at [AGENTS.md](AGENTS.md).
@@ -110,13 +110,13 @@ If you find a security problem in an existing skill, follow [SECURITY.md](SECURI
 
 ## Licensing of contributions
 
-This repository is licensed under [CC BY-NC 4.0](LICENSE). By submitting a contribution, you agree that:
+This repository is licensed under the [MIT License](LICENSE), and every contribution is accepted under the same licence. By submitting a contribution, you agree that:
 
-- you wrote it, or have the right to submit it;
-- it is licensed under CC BY-NC 4.0, and you will be credited for it in the skill's `metadata`;
-- Nikhil Tharwal may also offer it under other terms, including commercial licences, alongside the rest of the project.
+- you wrote it, or have the right to submit it under the MIT License;
+- it is licensed under the MIT License, the same as the rest of the project;
+- you will be credited for it in the skill's `metadata` (`author` for a new skill, `contributors` for changes to an existing one).
 
-If you can't agree to these terms, please mention it in your pull request before submitting.
+Don't submit material you can't license under MIT, such as text copied from copyrighted sources or work under a licence that restricts commercial use.
 
 ## Code of conduct
 

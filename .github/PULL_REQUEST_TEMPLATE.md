@@ -20,4 +20,4 @@
 - [ ] New skills: added a row to the category README and ran `python scripts/sync_catalog.py`
 - [ ] The header has `license`, `metadata.author` and `metadata.category`, and contributors are credited in `metadata.contributors`
 - [ ] No secrets, personal data or copied copyrighted text
-- [ ] I agree to license this contribution as described in [CONTRIBUTING.md](../CONTRIBUTING.md#licensing-of-contributions)
+- [ ] I agree to license this contribution under the [MIT License](../LICENSE), as described in [CONTRIBUTING.md](../CONTRIBUTING.md#licensing-of-contributions)
