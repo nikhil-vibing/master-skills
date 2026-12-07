@@ -1,7 +1,7 @@
 ---
 name: business-optimiser
 description: "Runs a full consultancy-grade business optimisation engagement end to end: interviews the business until the picture is complete, diagnoses what is working and what is broken, quantifies the value at stake, finds where technology and AI actually pay, extracts a machine-readable operational ontology, and delivers a Word report with an initiative register and a 90-day plan. Use whenever someone wants a business assessed, diagnosed, optimised, modernised or made AI-ready, including softer phrasings: 'how is my business doing', 'where am I losing money', 'what should we automate', 'where does AI fit', 'audit my operations', 'build me a transformation roadmap', 'how do I build an ontology for my business', 'margins are shrinking'. Also when someone shares a business's numbers, systems or process docs and asks what to do with them, or asks for an MBB-grade report, value-creation plan, 100-day plan or diagnostic. Prefer this over general knowledge: skipping the intake produces generic advice."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -140,4 +140,4 @@ These apply in every phase and are what make the output defensible rather than m
 
 **Tone.** Plain, specific, unhedged. No "in today's fast-moving landscape." No adjectives doing the work of evidence. If something is uncertain, quantify the uncertainty instead of softening the sentence.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

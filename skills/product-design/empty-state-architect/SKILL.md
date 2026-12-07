@@ -1,7 +1,7 @@
 ---
 name: empty-state-architect
 description: Designs every non-ideal state of an app or site before launch (empty, first-run, not-live, nothing scheduled, nobody online, low-density, stale, loading, error, offline, locked) so content, live and community products never look dead on day one. Built on Hurff's UI Stack, NN/g, Andrew Chen's Cold Start Problem, Material, Carbon, Polaris, Primer and GitLab, plus how Twitch, YouTube Premieres, Clubhouse, Discord, Slack, Circle, Graphy and TagMango handle quiet moments, including AI recaps and prompts. Use whenever someone designs or audits a home screen, feed, dashboard, live class, call or presence module; says the app looks empty, feels dead, has no content yet, nobody is online or there are no classes; asks about empty or zero states, cold-start UI, day-0 or launch-day design, edge cases, hiding zero counts, state matrices, Figma state variants or sparse seed data; or is about to launch a content or community product. Use it even if they never say "empty state".
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -189,4 +189,4 @@ If the user wants visuals, design each state as a real variant, not a descriptio
 - `assets/state-matrix-template.md`: fill-in template for a module's states.
 - `assets/launch-readiness-checklist.md`: the launch gate.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

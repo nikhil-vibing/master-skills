@@ -1,7 +1,7 @@
 ---
 name: thumb-reach-focus-audit
 description: Audit mobile app screens (Pencil frames, screenshots or code) for one-handed right-thumb reach, target sizes and ADHD/cognitive-load friendliness, with sourced rules and measured positions. Use when someone asks "can the thumb reach this", "is this ADHD-friendly", "physical accessibility", "where should this button go", or before handing a mobile design to a developer.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -79,4 +79,4 @@ Rank the findings, worst first. For each one give:
 
 Then list what passes. End with any claims for which no source was found. Don't fix anything unless the person asked for fixes.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

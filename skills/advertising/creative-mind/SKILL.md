@@ -1,7 +1,7 @@
 ---
 name: creative-mind
 description: Think like a world-class creative. Reverse-engineers how big ideas are actually found and judged, from advertising masters (Bernbach, Ogilvy, Trott, Hegarty, Sutherland, Piyush Pandey, Harmon Brothers, Duolingo, CRED, MrBeast), idea-makers outside ads (James Webb Young, Koestler, de Bono, The Onion, Pixar, TRIZ, Tharp) and creativity science (Goldenberg's ad templates, incubation, divergence x relevance, Binet and Field, attention research). Use whenever the user wants the thinking behind ideas, not just a deck - 'how do I get better ideas', 'I'm stuck', 'my ideas feel generic or cliche', 'is this idea any good', 'judge, critique or score this concept', 'why does this ad work', 'break down this campaign', 'run a brainstorm', 'find the insight', 'will this stop the scroll', 'train my creativity', creative drills or a practice plan. Covers ads, hooks, content, launches, stunts, names and campaigns in the 2026 attention economy. For a full brand-to-ad idea deck use ad-idea-engine; for scripts use d2c-story-ads.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -207,4 +207,4 @@ Read `references/practice.md`. Creativity improves like any craft: daily reps, h
 | `references/evidence.md` | When the user asks for sources, numbers or how strong the evidence is |
 | `assets/output-templates.md` | The output format for every mode |
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

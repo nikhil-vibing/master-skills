@@ -1,7 +1,7 @@
 ---
 name: d2c-story-ads
 description: Writes human, story-driven ad scripts for D2C products (15s, 30s, 45–60s) from a product brief, scene by scene with exact timecodes, visuals and actions, camera shot/angle/movement, lighting, dialogue/VO, SFX, music, on-screen text and product/brand/CTA placement. Every script is built around a real person in the exact moment the product's problem hits, and the people around them (social stakes and social payoff). Grounded in 2026 attention research (TikTok, Meta Andromeda, YouTube ABCD, System1, Binet & Field, Ehrenberg-Bass, Harmon Brothers, Dollar Shave Club, Pocket, Clicky). Use whenever someone gives a product, product page or brand and wants an ad, commercial, reel or short ad, UGC-style ad, launch film, ad script, storyboard, shot list, hooks or ad concepts, including AI-generated ads, even if they only say "make an ad for this". Not for creator explainer reels about tools (storyteller-engine).
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -196,4 +196,4 @@ Use markdown in the reply for a single script. For a production pack (several sc
 | `references/testing-and-variants.md` | Step 8: hook variants, concepts vs iterations under Meta Andromeda, cut-downs, metrics per beat, localisation layers, AI production |
 | `references/research-foundations.md` | When the user asks "why", wants sources, or pushes back. It has the masters table, disagreements between sources, and myths to avoid |
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

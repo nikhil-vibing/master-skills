@@ -1,7 +1,7 @@
 ---
 name: humanize-text
 description: "Rewrite any text so it reads like a real person wrote it, keeping every fact and staying within about 10% of the original word count. Removes the tells readers use to spot AI writing (words like delve, pivotal, crucial, tapestry; 'it's not X, it's Y' flips; reflexive lists of three; 'The result?' reveals; tidy summary endings; bold, headings, emoji and bold-label bullets; em-dash habits; chatbot leftovers) and adds what makes writing feel human: plain verbs, uneven rhythm, the point up front, a clear stance and concrete detail from the source, never invented. Use whenever the user pastes or uploads text and asks to humanize it, make it sound human, natural, less AI, less robotic, less ChatGPT or less corporate, de-slop it, remove the AI tone, or make it sound like them: LinkedIn posts, emails, articles, blogs, essays, captions, web copy, reports, notes, including drafts Claude wrote. Also on /humanize-text or a bare 'humanize this'. For a formatted .docx, rewrite here and use humanize-docx for the file."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -159,4 +159,4 @@ Keep the original's language. For non-English text, apply the structural rules (
 - `references/examples.md`: three verified before/after rewrites (social post, work email, neutral article paragraph) with word counts and notes on what changed and what was left alone. Read the closest one when you're unsure how far to push a register.
 - `scripts/check.py`: the checker described in steps 2 and 7.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: content-engineer
 description: "Builds a complete content-production bible for any content type on any social platform — the MrBeast-production-doc level of guide, but for Reels, carousels, LinkedIn posts, X threads, Shorts, TikToks, newsletters, blogs, etc. Researches the platform's CURRENT algorithm, KPIs, and rules, finds the proven masters of that exact format, extracts working patterns, and compiles it all into a .docx bible. Use on 'content engineer [type] for [platform]', 'complete guide for [content type]', 'content playbook/bible', 'how to master [reels/carousels/threads/shorts]', 'latest rules/algorithm/KPIs for [platform]', 'full breakdown of [content type]', or any request for a deep, current content-production system for a specific format on a specific platform."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -71,4 +71,4 @@ Content Engineer builds the *complete production system*. When the user also nee
 
 **Content Engineer = platform intel + proven masters + complete production system + latest data.**
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

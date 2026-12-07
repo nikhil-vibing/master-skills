@@ -1,7 +1,7 @@
 ---
 name: ad-director
 description: Direct short UGC-style ads and AI-generated ad films the way proven directors do — patterns shared by UGC strategists (Barry Hott, TikTok, YouTube ABCD, Meta Andromeda), ad-film masters (Tom Kuntz, Spike Jonze, Prasoon Pandey, Prakash Varma, Ram Madhvani) and AI filmmakers (PJ Accetturo, Coca-Cola's studios, Moonshot). Use whenever the user wants to direct or plan a UGC or ad shoot, write a creator brief or shot list, turn a script into AI video prompts (Veo, Kling, Runway, Seedance, Arcads, HeyGen), plan a hybrid real + AI ad, decide what to shoot real vs generate, break down or reverse-storyboard an ad, critique an ad, cut or AI output, check AI-ad disclosure (ASCI, FTC), or get better at directing ads. Also trigger on 'direct this', 'how would a director shoot this', 'why does my AI ad look fake', 'make this feel native'. To write the script itself use d2c-story-ads; for creator explainer reels use storyteller-engine.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -174,4 +174,4 @@ Apply these when the audience is Indian, because Indian ad filmmaking differs fr
 | `references/compliance.md` | Any AI people or voices, testimonials, results claims, influencers |
 | `references/practice-plan.md` | Mode 5: the 12-week plan and how to adapt it |
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -2,7 +2,7 @@
 name: design-transformer
 description: Transforms the design of existing apps and websites from generic "AI slop" into clean, professional, native-feeling UI/UX, and designs new screens the same way. Diagnoses slop tells and usability problems, writes PRODUCT.md and DESIGN.md context files, commits to a named direction, rebuilds the UI (code, mockups or prompts) using platform conventions (iOS HIG, Material 3, Expo/React Native, SwiftUI, Flutter, web), then runs screenshot critique loops. Use whenever someone shares an app or site (screenshots, code, repo, Figma, URL) and wants it redesigned, polished, modernised, made professional or less AI-generated, or asks "why does this look generic/cheap/AI-made", "unslop this", "audit or score this UI", "make it feel native", "build a DESIGN.md", or wants prompts for Stitch, Claude Code, v0, Lovable or Cursor that produce non-generic design. Use it even when they only say "make this look better".
 compatibility: Scripts need Python 3. snap.py needs Playwright with Chromium; side_by_side.py needs Pillow. Everything else works with no dependencies.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -236,4 +236,4 @@ Keep it tight. The work is the evidence, so don't pad it with theory.
 - `scripts/snap.py`: web screenshots at mobile, small, tablet and desktop sizes, plus dark mode and reduced motion.
 - `scripts/side_by_side.py`: builds a before/after comparison image.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

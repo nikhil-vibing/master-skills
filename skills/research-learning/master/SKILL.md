@@ -1,7 +1,7 @@
 ---
 name: master
 description: "Research-first execution engine. Finds the proven masters of any field, studies their documented methods, extracts the patterns they share, and applies those patterns to the user's specific context and goal — every recommendation traced back to someone who proved it works. Use this whenever a request pairs a CONTEXT with a GOAL and would benefit from grounding in real, proven methods rather than generic advice: 'grow on LinkedIn', 'plan my dev career', 'build a pitch deck', 'write cold emails that convert', 'learn ML in 3 months'. Also use it on explicit cues — 'use the master method', 'find the best minds for this', 'reverse-engineer [goal]', 'learn from the greats', 'who are the masters of [field]', 'proven patterns for [goal]'. Domain-agnostic: content, careers, business, learning, design, sales, marketing, product, fundraising, or any field where the user wants execution grounded in proven patterns."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -113,4 +113,4 @@ Master handles the *research and strategy*. When the deliverable needs a specifi
 
 **Master = context in, proven-pattern-grounded output out. Every time.**
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

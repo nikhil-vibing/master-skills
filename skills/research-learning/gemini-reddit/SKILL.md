@@ -1,7 +1,7 @@
 ---
 name: gemini-reddit
 description: 'Get real human opinion and lived-experience evidence into research by routing Reddit through Gemini Deep Research. Claude''s crawler is blocked from reddit.com, so this skill writes world-built, netnographic prompt files into the current folder — one per domain — which the user runs in Gemini (licensed Reddit access) and pastes back for grading and integration. Use whenever research needs what real people who actually did/used/bought something say rather than marketing copy, vendor claims, or SEO listicles: evaluating courses, tools, products, services, bootcamps, careers, or any "is X actually worth it" question. Also trigger on "check Reddit", "what do people actually say", "real user reviews", "is this worth it", "community consensus", or when a research answer feels like it came from press releases. Do NOT use for questions answerable from documentation, or where no community discusses the topic.'
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -117,4 +117,4 @@ The highest-value outputs, in order:
 - `references/agent-routing.md` — which agent, why, current Reddit licensing state, and the handoff script.
 - `references/ingestion.md` — grading returned answers, the caveats to always state, and how to integrate.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -11,7 +11,7 @@ description: >-
   cheap/generic" all apply. Covers color and theming (light + dark), typography and number formatting,
   layout and density, chart selection, component anatomy, and WCAG accessibility, with concrete hex values,
   spacing, and specs ready to apply.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -103,4 +103,4 @@ Before calling a dashboard done, confirm:
 
 When improving a dashboard that already exists (e.g., a dark, green-accented revenue dashboard), don't rebuild from scratch — audit it against the seven core patterns and the checklist, then fix the highest-leverage gaps first (usually: tabular numerals, color-alone encoding, missing deltas, shadow-based dark elevation, and absent loading/empty states). Keep the brand accent; discipline *where* it's used rather than replacing it.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

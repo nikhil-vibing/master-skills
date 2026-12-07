@@ -1,7 +1,7 @@
 ---
 name: ad-idea-engine
 description: Generates big, attention-grabbing ad and campaign ideas for any brand, product or service, the way the masters did it (Bernbach, Wieden+Kennedy, Harmon Brothers, Piyush Pandey, Maximum Effort, CRED, Liquid Death, Duolingo). Finds the customer pain and insight, picks the right mode (new-product launch, challenger, established brand), runs 10 twist engines (name the enemy, confession, reversal, deprivation, exaggeration, cast against type, format hijack, metaphor, proof spectacle, taboo made safe) to produce 30+ ideas, scores them, and develops the best 3 into concept cards with hooks, taglines, 30s concept scripts, campaign legs and a 2026 platform plan. Use whenever someone names a brand or product and wants ad ideas, campaign ideas, a creative concept, a big idea, GTM or launch creative, a funny, sarcastic or witty angle, taglines or hooks, or asks how to grab attention or go viral, even if they just say ideas for X. Scene-by-scene scripts go to d2c-story-ads; shoots and AI video prompts to ad-director-new.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -176,4 +176,4 @@ Write lines in the market's language, for example Hinglish for urban India, with
 | `references/campaign-library.md` | Step 6 (precedents), or when the user asks "what's worked before" |
 | `assets/idea-deck-template.md` | The output format |
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: storyteller-engine
 description: "Short-form video script engine for AI/tech creators who explain complex tools to non-technical audiences (sales, marketing, ops, finance, business owners). Turns a tool name or concept into a 60–90s spoken story using a three-layer system — Natural Script structure, the 5 Rules of storytelling, and the PAST sensory framework — in Hinglish or US English, with two creator blueprints (Deep Dive and Cascading Loop). Use whenever the user wants a reel/short/talking-head script, an AI explainer, or to 'make a video about [tool]', 'explain [AI concept] simply', 'write me a script', 'turn this into a reel', 'script for non-tech audience' — even when they just hand over a tool name and expect a script back. Runs the full pipeline: tool research, audience framing, style selection, scripting, and filming notes."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -70,4 +70,4 @@ If the user doesn't specify, default to Deep Dive for single-tool content, Casca
 
 Run `references/quality-checklist.md` before delivering. The checks that matter most: zero unexplained jargon in the first 15 seconds, the tool named only *after* the need is established, proof that's specific ("12 PDFs in 8 minutes," not "it saves time"), one honest limitation, a tonal shift, and a close that's meaning — not "like and subscribe."
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

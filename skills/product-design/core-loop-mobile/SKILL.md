@@ -1,7 +1,7 @@
 ---
 name: core-loop-mobile
 description: Audits, redesigns and designs mobile apps with the Core-Loop Framework, 10 pillars (Type System, Structure, Color and Surfaces, Content Not Copy, Signature Loop, States, Speed, Access, Return Paths, Craft and Motion). It is the mobile counterpart of the six-step landing-page redesign (typography, layout, color, content, signature interaction, craft). Built for content-heavy apps such as news, reading and read-later, learning, community and social feeds, and catalogs, and covers reading ergonomics, feed and list layouts, density, search, libraries, save and resume, with iOS HIG and Material 3 specs. Use whenever someone wants a mobile screen, flow or app audited, scored, redesigned or designed from scratch, asks how landing-page design rules apply to apps, wants a feed, article view, reader or library to feel professional, or wants a pillar checklist or build brief for an app, even if they never name the framework. For websites and landing pages use design-transformer instead.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -184,4 +184,4 @@ Platform guidance moves (iOS 26 Liquid Glass, Material 3 Expressive). When an an
 - **habit-harness:** which convention users expect for a specific icon, gesture or placement.
 - **engagement-loop-architect:** retention loops, streaks, notifications and dark-pattern risk (a Pillar 9 deep dive). The Signature Loop is about delivering value, not about hooks.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

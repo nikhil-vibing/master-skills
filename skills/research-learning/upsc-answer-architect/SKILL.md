@@ -1,7 +1,7 @@
 ---
 name: upsc-answer-architect
 description: "Think like a UPSC Civil Services Mains examiner and a top-ranking answer-writer — the reverse-engineered minds of 16 masters (AIR-1 toppers, renowned faculty, and the documented evaluation machinery). Use whenever the user works on UPSC Mains answer writing and wants the thinking, scoring, or craft behind it, not generic tips: 'score this answer', 'how many marks would this get', 'evaluate/review my answer', 'what is missing and what to add', 'write a full-marks model answer', 'how would a topper answer this', 'decode this question', 'what does this directive demand', 'structure a 10 or 15 marker', 'improve my answer writing', 'build me a Mains practice plan'. Covers Arts and humanities subjects — History, Philosophy, Geography, Political Science and IR, Sociology, Ethics (GS4) and Essay — plus the GS humanities papers. Grounds every judgment in proven topper methods and reverse-engineered examiner logic. If a UPSC Mains answer needs evaluating, architecting, decoding, or sharpening, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -154,4 +154,4 @@ A short signing-off note, like an evaluator's coverage comment:
 - `references/evaluation.md` — the full Examiner's Rubric, the documented marking machinery, the topper marks data and per-question bands, the complete directive-word guide, the Missing/Add/Change diagnostic, the four-stage preparation roadmap, and the caveats. Load in EVALUATE and TRAIN modes.
 - `references/subjects.md` — per-subject tactics and media diet for History, Philosophy, Geography, PSIR, Sociology, Ethics, Essay, and GS-general. Load in ARCHITECT and TRAIN modes, and whenever you pick a subject lens.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: copywriter
 description: "Full-stack brand copywriting engine — takes a brand input and produces a polished copy deck with 3 distinct strategic directions, grounded in competitor research, user-language mining, and the techniques of top copywriters. Use whenever the user wants to write or strategize copy: landing-page copy, ad copy, taglines, email sequences, social copy, sales pages, website copy, UX microcopy, value propositions, brand voice, or messaging strategy. Trigger on 'write copy for this', 'help me with messaging', 'copy deck', 'conversion copy', 'brand voice', or when the user shares brand guidelines / a PRD and wants persuasive branded content back. If writing persuasive or branded content is in play, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -65,4 +65,4 @@ For each selected direction, produce a complete, **ready-to-use** set — final,
 - All copy is original. Learn techniques from competitors and masters — never lift their words.
 - If existing copy works, refine it; if it's broken, rebuild from the ground up.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -92,8 +92,11 @@ def check_skill(skill_dir: Path, category: str, category_title: str | None) -> l
     if compat is not None and (not isinstance(compat, str) or len(compat) > 500):
         errors.append("'compatibility' must be a string of at most 500 characters")
 
-    if not isinstance(fm.get("license"), str) or not fm["license"].strip():
+    lic = fm.get("license")
+    if not isinstance(lic, str) or not lic.strip():
         errors.append("'license' is required (see CONTRIBUTING.md)")
+    elif not lic.strip().startswith("MIT") and not (skill_dir / "LICENSE").is_file():
+        errors.append("license must be MIT (start the field with \"MIT\"); only a skill that ships its own LICENSE file may differ")
 
     meta = fm.get("metadata")
     if not isinstance(meta, dict):

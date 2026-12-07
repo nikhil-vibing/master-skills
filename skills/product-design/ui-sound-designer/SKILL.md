@@ -1,7 +1,7 @@
 ---
 name: ui-sound-designer
 description: Plan and add in-app UI sounds (earcons) to any app or web product. Understands the product end to end, recommends where sound helps and where it must stay silent, specs each sound (pitch contour, interval, timbre, length), gets the user's consent, then generates or sources the sounds and wires them into the codebase. Use whenever someone wants sounds, audio feedback, earcons, sonic UX or micro-interaction sounds in an app — "add sounds to my app", "what should make a sound", "design a join/leave sound", "our app feels silent/dead", "sound for mute/record/send/payment", "audit our app sounds", "make a sound system for this product" — even if they only say "make it feel more alive" about a voice, chat, call, community or payment flow. Not for ringtones, music, or video soundtracks.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -218,4 +218,4 @@ Use these when the user asks why a choice was made. Separate research from conve
 - **Case lessons:** Discord sounds only voice events, not text navigation. Zoom's join "doorbell" annoys at scale. Teams made DM sounds louder, then users said they cut through too much — adjust loudness per tier rather than redesigning. Messenger tunes sounds per device because phone speakers lack bass. Windows 11 moved to rounder, calmer waveforms. The Mac chime moved from a tritone to a C major chord because the tritone felt like a crash.
 - **Caveat:** most popular apps (WhatsApp, Discord, Meet, Instagram, Telegram) have never published how their sounds were designed; descriptions of their exact notes are fan analysis.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

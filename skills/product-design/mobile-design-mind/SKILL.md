@@ -1,7 +1,7 @@
 ---
 name: mobile-design-mind
 description: "Think like a world-class mobile product designer — the reverse-engineered minds of 13 masters (Norman, Nielsen, Krug, Chaudhri, Brichter, Matas, Zhuo, Wroblewski, Fogg, Eyal, Frost, Rams) as one design operating system. A partner that BOTH diagnoses and guides — it critiques screens, flows and apps through the masters' lenses AND walks you through designing them. Use for ANY mobile app design work: designing or critiquing screens, flows, onboarding, navigation, feeds and states; fixing information architecture or hierarchy; componentizing UI; nav-pattern calls; designing for retention or habit; wireframing, prototyping, usability audits; or decisions about mobile screens, interactions, gestures, IA, flows, design systems or user behavior. Also for sharpening design judgment. The product/UX/interaction thinking layer for mobile. For visual/brand aesthetics use art-director; identity brand-builder-v2; UI build frontend-design. If a mobile design decision needs judgment, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -117,4 +117,4 @@ A short signing-off note:
 - `references/critique-rubric.md` — the **Verdict** structure and a mobile-specific heuristic-evaluation checklist for DIAGNOSE mode; the three-goals diagnostic; the ethics stress test; the full "right call" decision logic with worked examples.
 - `references/mind-os.md` — the Stage 0→6 developmental path (raw mind → master), the daily operating loop, the consolidated master media diet (by stage and theme), hands-on practices, the 2026 AI-era leverage, and a staged action plan. Load for TRAIN mode and for the "study next" note.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

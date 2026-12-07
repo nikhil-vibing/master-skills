@@ -1,7 +1,7 @@
 ---
 name: ai-content-engine
 description: "Full-stack engine for AI content aimed at non-technical audiences — salespeople, small-business owners, marketers, everyday professionals. Runs the whole pipeline: research a real, painful audience problem; discover and verify the AI tool/workflow that solves it; then write a story-driven script (5 Rules + PAST framework) that makes the AI stupid-simple. Use whenever the user wants AI content, an AI tool review, an AI explainer or tutorial script, an AI workflow/use-case, or to 'make a video about [AI tool]', 'explain [AI concept] to non-tech people', 'find me an AI content idea', 'write a script about AI', 'research an AI solution for [workflow]', or content about AI for a specific role or industry. For any AI-related content targeting non-technical audiences, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -73,4 +73,4 @@ Before delivering, sanity-check the essentials: opens in the action, goal stated
 
 Deliver long-form scripts as a `.md` file; deliver short formats (reels, carousels, threads) inline unless a file is requested. If the user wants a Word document, use the docx skill.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

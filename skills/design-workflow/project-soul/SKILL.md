@@ -1,7 +1,7 @@
 ---
 name: project-soul
 description: Turn a large, messy pile of project context — meeting transcripts, prompts, PRDs, manifestos, brand notes, tool ideas, links, images, PDFs — into a soul.md, the single source of truth an AI agent reads to design and build the project on-brand instead of generic. Use this skill whenever the user wants to create, structure, audit, or update a soul.md, CLAUDE.md, AGENTS.md, design-system.md, brand-voice.md, or any project-context / agent-memory / agent-rules file. Also trigger when the user dumps a lot of project material and says anything like "turn this into context for my agent", "build my project's soul", "give my agent taste", "my AI output looks generic/templated", "set up context so Claude designs on-brand", or "here's everything about my project — make the context file". Built for design, branding, visual identity, and prototyping projects, but works for any project.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -151,4 +151,4 @@ Read these when the phase calls for them:
 - **Inventing values they never expressed** to fill out a template section. Leave it empty and say so.
 - **Explaining React to the model.** It knows. Spend the budget on what only *they* know.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

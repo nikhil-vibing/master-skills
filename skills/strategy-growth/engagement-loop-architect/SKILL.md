@@ -1,7 +1,7 @@
 ---
 name: engagement-loop-architect
 description: Engagement-loop and habit-design engine for social, community and consumer apps, built on the masters (Skinner, Schultz, Fogg, Eyal, Schull, Alter, Chou, Andrew Chen, Kraut and Resnick) and on the 2024-2026 lawsuits and EU rulings on addictive design. Use it to reverse-engineer how Instagram, TikTok, Snapchat, YouTube, Reddit, Discord, Duolingo or Skool hook users; to design retention, notification, streak, gamification, feed and onboarding loops for an app or community; to audit a product for dark patterns and regulatory risk; or to diagnose why users or members stop coming back. Trigger on hook model, habit or dopamine loops, variable rewards, retention mechanics, DAU/MAU, stickiness, streaks, points and leaderboards, push strategy, infinite scroll, making an app sticky or addictive, dead Discord or community engagement, humane design and addictive-design law, even if the user never says 'engagement loop'. Market strategy goes to community-platform-strategist; screen UX to mobile-design-mind.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -168,4 +168,4 @@ Read only what the current mode needs.
 - `references/evidence.md`: what the neuroscience and psychology support, the business incentives, and the list of claims to hedge. Read for Explain and whenever you're about to quote a statistic.
 - `references/audit-rubric.md`: the scoring rubric, component-by-component audit questions, metric definitions, and output templates. Read for Audit and Diagnose.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: paul-rand-art
 description: "Paul Rand's reconstructed decision procedure for corporate identity — the method between brief and locked mark, separated from his mid-century aesthetic. Use whenever a logo, mark, wordmark, logotype, monogram, or identity system is designed, chosen, critiqued, defended, or presented: 'design a logo for X', 'is this mark any good', 'why does this identity feel weak', 'will this hold up small', 'critique this wordmark', 'how do I present logo concepts to a client', 'write the rationale for this mark', 'one concept or three'. Also trigger on reduction, legibility, favicon, one-colour or reversal questions, figure-ground and counterform problems, mnemonic device selection, containing forms, logo-vs-identity-program confusion, and any mention of Paul Rand or the IBM, ABC, UPS, NeXT, Westinghouse, Morningstar or Enron marks. Use it even when the user says 'brand' but means 'mark'. Do NOT use it to imitate 1960s modernist styling — this skill supplies the method, never the period look."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -236,4 +236,4 @@ Close substantial output with a short read: the organizing idea in one line, the
 tests it passed and the one it barely passed, and the single thing you'd watch
 over the next five years.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

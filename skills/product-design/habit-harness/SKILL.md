@@ -1,7 +1,7 @@
 ---
 name: habit-harness
 description: "Designs and audits apps, sites and features so they use the digital habits people already have (Jakob's Law in practice). Holds a 2026 catalogue of learned conventions: icons, colour meanings, feedback like green payment ticks, navigation and button placement, gestures, spacing and touch targets, social, chat, AI-chat, e-commerce, quick-commerce, UPI and payments, OTP and login, media, maps. Each comes with the product that trained it, the evidence, iOS/Android/web differences and regional layers (India, China, US/EU, RTL). Use when creating, proposing or pitching a new app, site or feature; when checking a screen, flow or Figma frame against user expectations; or for questions like 'what do users expect here', 'is this intuitive', 'which icon means X', 'where should this button go', 'will users get this gesture', 'should we break this convention', or a redesign risk check. Trigger even if the user never says 'convention'. Broader mobile UX: mobile-design-mind; retention loops: engagement-loop-architect."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -152,4 +152,4 @@ Apply these silently. Cite the source only when naming it helps persuade.
 - `dashboard-designer`: data and financial dashboards.
 - `frontend-design`: building the UI once the Habit Map is agreed.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: eve-prototypes
 description: Evolutionary multi-variant prototyping engine (Eve Bouffard / YC workflow) — reads the project's soul.md, gathers visual inspiration, generates N genuinely different prototype directions (N ≤ 16) in one go, lets the user pick their top ~3, and breeds the next generation from that feedback, with "dials and knobs" (adjustable design parameters) throughout. Use whenever the user wants to prototype ANYTHING digital in multiple variations or directions — websites, landing pages, mobile screens, app UI, dashboards, visuals, animations, shaders, social graphics, posters — via code, Pencil, or Paper design apps. Trigger on "eve prototypes", "16 variations", "generate variations/directions", "prototype this", "explore design directions", "one-shot variations", "parallel prototypes", "breed the next batch", or when the user shares a soul.md/brand context and wants visual/UI options. If the user wants more than one design candidate of anything digital, use this skill.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -104,4 +104,4 @@ Anything digital: websites, landing pages, mobile app screens, dashboards, UI co
 - `references/dials.md` — how to design orthogonal dials per project type, MAP-Elites cell assignment, and feedback→dial translation patterns.
 - `references/mediums.md` — generation + presentation technique per medium (code/web, mobile, Pencil, Paper/shaders, social visuals/animation) and sample-data standards.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

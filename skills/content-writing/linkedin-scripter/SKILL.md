@@ -1,7 +1,7 @@
 ---
 name: linkedin-scripter
 description: "World-class LinkedIn content writer powered by a research-first engine. Combines proven master patterns (Justin Welsh, Jasmin Alić, Sahil Bloom, Nicolas Cole) with LIVE platform intelligence — current algorithm state, KPIs, benchmarks — all grounded in real data. Operates in two modes: QUICK (instant script from baked-in patterns) or RESEARCH (live web research for current masters + platform intel before writing). Trigger whenever the user wants to write a LinkedIn post, LinkedIn carousel, LinkedIn article, LinkedIn content, professional content, thought leadership post, personal branding post, or any variation of creating content for LinkedIn. Also trigger for 'help me post this on LinkedIn', 'write a LinkedIn post about', 'LinkedIn strategy', 'LinkedIn growth', 'turn this into a LinkedIn post', 'professional content', or when the user gives an idea and expects LinkedIn content back. This skill turns raw ideas into high-engagement LinkedIn posts grounded in proven patterns from the world's best."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -275,4 +275,4 @@ MASTER'S MARGIN NOTE:
 
 When in RESEARCH mode, read `references/research-engine.md` BEFORE writing. Run the full pipeline: Platform Intel → Discover Masters → Study → Extract Patterns → Execute with attribution.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

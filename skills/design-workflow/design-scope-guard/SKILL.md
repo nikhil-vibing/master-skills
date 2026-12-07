@@ -1,7 +1,7 @@
 ---
 name: design-scope-guard
 description: Keeps AI design tools (Figma Make, Figma MCP, Stitch, v0, Lovable, Cursor, Claude Code, Pencil, chat models) from adding unrequested features, widgets, nudges or copy to screens, while surfacing genuinely missing states, edge cases and accessibility fixes as suggestions the designer approves. Use whenever someone designs or prompts a screen, flow or feature with AI; says the AI added things they didn't ask for, hallucinated features, pulled in a widget or notification from elsewhere in the app, changed more than asked or ignored the brief; or wants a screen brief, scope-locked prompt, rule file (CLAUDE.md, AGENTS.md, Cursor rules, Lovable knowledge, Make guidelines, Stitch DESIGN.md) or an audit of an AI-generated screen for extra elements. Also use when Claude itself designs or mocks up a screen, so it builds only what was asked and proposes the rest. Use it even if the user never says "scope".
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -199,4 +199,4 @@ This is the same discipline Claude asks of other tools; applying it to its own o
 - `references/why-it-happens.md`: causes and evidence. Read when the user asks why, or needs to explain it to a team.
 - `assets/screen-brief-template.md`: the brief to fill in BRIEF mode.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

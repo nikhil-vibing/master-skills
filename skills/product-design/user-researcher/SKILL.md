@@ -1,7 +1,7 @@
 ---
 name: user-researcher
 description: "Think like a world-class UX researcher — the reverse-engineered minds of 12 user-research masters (Norman, Nielsen, Krug, Young, Hall, Rohrer, Sharon, Goodwin, Portigal, Bell, Sanders, Weinschenk) and their lineage. Use whenever the user makes a decision about understanding users, behavior, or the product–user–business fit and wants the thinking, not just an answer: 'how should I research this', 'what should I ask users', 'design a study/interview/survey', 'is this a good research question', 'help me synthesize these interviews', 'critique my research plan', 'help me think like a UX researcher', 'what to read to get better at research'. Covers UX/user research, usability, discovery, generative and evaluative research, interviewing, synthesis, personas, and research strategy — the THINKING layer that frames the question, picks the method, and turns observation into a decision. Hand to master for another field's masters, or art-director / brand-builder-v2 for visual/brand direction."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -135,4 +135,4 @@ A short signing-off note, analogous to a research readout's "so what":
 - `references/methods-map.md` — Rohrer's full landscape (the three axes mapped over the product lifecycle), the method-selection table (which method answers which kind of question), the **Verdict** structure and a diagnostic checklist for CRITIQUE mode, and worked examples of method-question fit. Load for INVESTIGATE method choice and all CRITIQUE work.
 - `references/canon.md` — the consolidated media diet: the tiered reading list (foundations → deepening → mastery & roots), key essays/talks/podcasts, hands-on practices, and advancement thresholds. Load for TRAIN mode and for the "study next" note.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

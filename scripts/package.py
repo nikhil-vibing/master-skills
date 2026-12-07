@@ -2,7 +2,8 @@
 """Package skills as .skill files for uploading to claude.ai.
 
 A .skill file is a zip archive whose root folder is the skill itself
-(<skill-name>/SKILL.md plus any references, scripts and assets).
+(<skill-name>/SKILL.md plus any references, scripts and assets). Skills without
+their own LICENSE get a copy of the repository's MIT LICENSE.
 
 Usage:
     python scripts/package.py                 # every skill
@@ -36,6 +37,9 @@ def package(skill_dir: Path) -> Path:
                 continue
             if path.is_file():
                 zf.write(path, Path(skill_dir.name) / rel)
+        if not (skill_dir / "LICENSE").is_file():
+            # MIT asks for the notice to travel with every copy, including a single packaged skill.
+            zf.write(ROOT / "LICENSE", Path(skill_dir.name) / "LICENSE")
     return out
 
 

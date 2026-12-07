@@ -1,7 +1,7 @@
 ---
 name: moving-letter
 description: Rewrites any text the user gives (post, letter, memo, essay, launch note, email, thread, manifesto draft) into a short, personal, moving letter in the style of the tech letters that move people (Bezos's Day 1, Jobs at Stanford, Nadella's first email, Chesky's layoff letter, Andreessen's It's Time to Build, Lütke's AI memo), tuned for 2026 public tech audiences (engineers, vibe coders, designers, builders), and keeps the word count within about 10% of the original. Use whenever the user pastes text and asks to make it move, inspire or hit emotionally; make it more personal, human, less AI or less corporate; make it sound like a big brother or one of us; turn a draft into a founder letter, open letter or letter to builders; or invokes /moving-letter. Trigger even if they only say "rewrite this", "make this hit harder" or "make it resonate" about text aimed at tech or builder readers.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -167,4 +167,4 @@ Notice what the rewrite does: it names the fear, gives a confession slot instead
 - the original is **over 500 words** and you need the annotated canon for structural moves;
 - you're unsure which pattern fits, or the user asks *why* a change was made.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

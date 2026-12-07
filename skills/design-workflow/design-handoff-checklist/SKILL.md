@@ -1,7 +1,7 @@
 ---
 name: design-handoff-checklist
 description: Audits a design inside the user's design file (Figma, Pencil, Penpot, Paper or a similar canvas) and writes a design-specific developer-handoff checklist panel onto the canvas right beside it, catching the fine details developers and their AI coding agents miss (exact shades, near-duplicate colours, spacing, alignment, type styles, radii, shadows, states, motion, contrast, composition). Use whenever the user wants a handoff checklist, asks "is this ready for dev", "check or audit this frame/screen before handoff", "design QA checklist", "add a checklist in Figma/Pencil", "prep this for Cursor/Claude Code", says developers keep missing design details, or shares a design link and mentions handoff, even if they never say "checklist". Re-run it after fixes to refresh the panel and show what changed.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -197,4 +197,4 @@ Paths are relative to this skill's folder. Resolve them against wherever the ski
 - `assets/figma-annotate.js`: optional Dev Mode annotations for VERIFY details.
 - `scripts/checklist_tool.py`: `finalize` (validate, summary, delta, lint), `svg` (panel as an SVG for any canvas), `md` (Markdown or Trello list).
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: visual-first-ui
 description: Design app screens that communicate through components, icons, colour roles, state, data-viz and flows instead of paragraphs, labels and helper copy. Use whenever designing, generating, prompting, critiquing or fixing mobile app screens or UI with AI, especially in Pencil (pen.dev), Conductor or Claude Code. Trigger when a screen feels text-heavy, wordy, over-explained, generic or AI-made; when the user asks for minimal, visual, human-centred or show-don't-tell UI; when they want to turn copy into components, cut words, pick colours by meaning, or design empty, loading, error and success states; or when they want CLAUDE.md or design rules so an agent stops adding text everywhere. Also for auditing screens for text smells. Use it even if the user just says design this screen or make this less wordy.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -220,4 +220,4 @@ In Conductor, workspaces only get git-tracked files, so commit the rules and lib
 - `assets/claude-md-rules.md`: drop-in rule block for CLAUDE.md.
 - `scripts/text_audit.py`: heuristic text-density and text-smell audit for `.pen`, JSON, HTML, JSX/TSX, SwiftUI, Compose and Flutter files.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

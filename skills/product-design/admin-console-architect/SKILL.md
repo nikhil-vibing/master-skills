@@ -1,7 +1,7 @@
 ---
 name: "admin-console-architect"
 description: "Designs or audits admin/control consoles (back-office panels for apps, platforms, communities, hardware): IA, priority, roles, emergency controls, Home KPIs, onboarding, anti-patterns."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -279,4 +279,4 @@ Use tables for tiers, roles and states. Offer to turn the IA into a sitemap/flow
 - Product UIs change (YouTube Studio's "Insights" test, Stripe Sandboxes replacing test mode, the Polaris save-bar deprecation); the underlying patterns are stable. Search for current docs if a specific product detail matters.
 - There is no dedicated usability research on Cmd+K; recommend it as an accelerator only.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: brand-builder-v2
 description: "Full-stack brand identity builder with emotional foundation system. Trigger when the user wants to build a brand, create brand guidelines, visual identity, brand positioning, or design systems. Also trigger for: brand strategy, brand book, style guide, brand story, brand personality, tone of voice, brand emotion, brand DNA, brand brief, brand bible, brand assets. Trigger if user shares a product idea or PRD and asks 'how should this look' or 'help me brand this'. Handles the ENTIRE pipeline: emotional discovery, market research, competitive analysis, philosophy, visual direction, brand guidelines (.docx), and AI image generation prompts. If branding or visual identity is even tangentially relevant, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -424,4 +424,4 @@ Use the brand's own primary color as an accent in the document's heading styles 
 - Texture keywords from `references/texture-keywords.md` should be woven throughout the visual direction — they're what prevent the brand from looking like every other AI-generated identity.
 - The brand brief from Phase 5 becomes the user's rulebook. Every asset generated after follows it. Emphasize this to the user.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

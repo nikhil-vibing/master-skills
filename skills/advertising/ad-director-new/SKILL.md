@@ -1,7 +1,7 @@
 ---
 name: ad-director-new
 description: Directs short-form AI video ads (Seedance and similar) with a reaction-led story method - the character's reaction is the story and the product is its cause. Takes a product link, app-store page, screenshots or brief plus a target audience, finds the behavior insight, writes a Reaction, Discovery, Escalation, Attachment, Payoff script with each shot choice justified, then writes photo-driven character turnaround prompts, product and location sheets, timecoded Seedance prompts with HARD RULE sections split into generations, and an edit map. Use whenever the user says "make an ad for", "new product", "write a script for this app", "Seedance prompt", "AI ad", "ad like the reference", pastes a product or app link and wants an ad, or asks for character sheets or generation prompts for an ad, even without naming this skill. Prefer it over ad-director and d2c-story-ads for AI ad work.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -135,4 +135,4 @@ Keep the prose around the deliverables conversational and short. Put every promp
 - `references/seedance-format.md` — prompt template, HARD RULE library, standard STYLE and NEGATIVE blocks, and a full calibration prompt. Read before Stage 5.
 - `references/worked-examples.md` — Pocket, the focus shot (and why draft 1 failed), Napkin Math "The Collector". Read when shaping an insight or calibrating escalation. Add each finished ad here.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

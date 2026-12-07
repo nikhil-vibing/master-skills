@@ -1,7 +1,7 @@
 ---
 name: world-builder
 description: Rewrite any question into a "world-built" prompt that routes an LLM into a specific field's real, expert-native knowledge instead of a generic or cross-domain-average answer. Use this whenever someone wants a better answer to a question outside their own expertise, complains that AI output feels generic/shallow/obvious, asks how to "prompt better" or "get more accurate answers," wants to write a prompt for a domain whose vocabulary they don't know (e.g. a developer asking a marketing/legal/medical/finance question), or hands over a weak prompt and asks to improve it. Also trigger when the user references "world-building," "controlled framing," "context engineering," native/field vocabulary, persona/role prompting, or getting research-backed vs. hallucinated answers. Do NOT just add "you are an expert X" — this skill builds the world, it does not cast an actor.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -92,4 +92,4 @@ Keep the "why" tight. The prompt is the product; the explanation is the receipt.
 - `references/masters.md` — the practitioners this method is distilled from (prompt engineers + persuasion/world-building minds) and how their principles map onto prompting. Read this when the user wants the lineage, wants to go deeper on a specific master, or wants the human-persuasion parallels.
 - `references/examples.md` — worked before/after prompt transformations across several domains. Read this for concrete patterns to imitate, or when the user wants more examples than fit above.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

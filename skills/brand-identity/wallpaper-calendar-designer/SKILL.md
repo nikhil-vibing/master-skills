@@ -1,7 +1,7 @@
 ---
 name: wallpaper-calendar-designer
 description: Designs, art-directs, critiques and plans production for premium "wallpaper-grade" calendars people hang as room decor (poster, art, riso, halftone, collage, branded, creator or portrait calendars), built on research into Stendig, Pirelli, riso studios, Japan's calendar awards, K-pop Season's Greetings, Gen Z room culture and the Indian market. Use whenever someone wants to design, concept, audit or price a calendar that looks cool, aesthetic or premium; a year-at-a-glance poster, monthly wall calendar, family planner, desk or tear-off calendar; a branded or corporate calendar; a calendar with a person's photo; or asks why their calendar looks cheap, what Gen Z wants on a wall, or how to print, finish, package and launch a calendar. Use it even if they only say "make my calendar look like a poster".
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -106,4 +106,4 @@ Run `checklist.md` and report pass/fail per item with one-line fixes. Do this fo
 - Never treats market-size numbers as reliable (they conflict by an order of magnitude; see `market.md`).
 - Never reproduces another studio's or brand's calendar, characters or artwork; reference the *principles*, design original work.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

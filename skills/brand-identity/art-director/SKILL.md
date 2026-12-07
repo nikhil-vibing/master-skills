@@ -1,7 +1,7 @@
 ---
 name: art-director
 description: "Think like a world-class Art Director — the reverse-engineered minds of 13 modern masters across advertising, graphic design & identity, editorial, and film/production design. Use whenever the user makes a VISUAL or BRAND decision and wants the thinking behind it, not just a deliverable: 'art-direct this', 'what's the visual direction', 'what suits this brand/audience/product', 'give me a moodboard/reference direction', 'how should this look', 'is this design any good', 'critique/review this layout/poster/cover/deck/reel/identity', 'why does this feel generic', 'make it less templated', 'help me develop my eye/taste', 'what should I study to get better'. Also for choosing type/color/layout/imagery with intent, the LOOK of a brand/deck/reel/spread, and building a media diet. This is the art-directorial THINKING layer — approach, taste, and 'what suits what.' For a full brand identity built end-to-end, hand off to brand-builder-v2. If a visual decision needs judgment, use this skill."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -119,4 +119,4 @@ A short signing-off note, analogous to a director's coverage note:
 - `references/critique-rubric.md` — the **Verdict** structure and a diagnostic checklist for CRITIQUE mode; the full "what suits what" decision logic with worked examples.
 - `references/canon.md` — the consolidated media diet, reading/viewing list, and taste-development practices (incl. Scher's radical/nice/tired/ugly clock) for TRAIN mode and for the "study next" note.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

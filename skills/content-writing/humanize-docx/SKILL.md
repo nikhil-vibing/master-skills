@@ -1,7 +1,7 @@
 ---
 name: humanize-docx
 description: "Transform polished, over-formatted Word documents into raw, human-feeling documents that read like a real person typed them. Trigger whenever the user says 'humanize', 'make it look human', 'raw version', 'no formatting', 'field notes', 'make it feel typed', 'less corporate', 'less AI', 'remove polish', 'rough draft feel', 'like I wrote it', 'like someone just opened a doc and typed', 'no cover page', 'no fancy formatting', 'strip formatting', 'casual doc', 'notes style', or any variation asking to make a .docx feel authentic, handwritten, unpolished, or like personal notes rather than a generated report. Also trigger when user provides a formatted .docx and asks to 'redo it' or 'simplify it' in a more natural way. This skill applies to BOTH creating new humanized documents from scratch AND converting existing polished documents into human-feeling ones."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -211,4 +211,4 @@ Before delivering, verify:
 - **If the user wants BOTH polished and humanized versions**: Create the polished one first using standard docx skill, then humanize it as a second file
 - **If the source material is very long (20+ pages polished)**: The humanized version should be shorter. Cut redundancy, merge sections, drop anything that reads like filler. Real notes are concise.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

@@ -1,7 +1,7 @@
 ---
 name: flat-illustration-prompter
 description: "Turns an idea plus a colour scheme into a production-ready image-gen prompt for flat vector / SaaS-style illustration — the Corporate Memphis, unDraw-blue, monoline, duotone and isometric dialects used across software. Use WHENEVER the user wants an illustration prompt or art in this style: 'write me a prompt for Nano Banana / Gemini / GPT Image', 'I need art for my empty state / 404 / hero / onboarding / blog', 'make an image of X in flat vector style', 'illustration in these brand colours', or when they share a reference illustration and want more like it. Also for feature graphics, docs and changelog spot art, app-store screenshots, and icon or spot-illustration SETS that must stay consistent. Trigger it even when they only say 'make me an image of…' and mention a product, a palette, or a hex code — the art direction, palette lock, model-specific prompt shaping and run settings are the whole value. Not for photorealism, 3D, logos (use paul-rand-art) or full identity systems (use brand-builder-v2)."
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -294,4 +294,4 @@ Four short lines, no padding:
 - `references/model-playbook.md` — current model IDs, sizes, aspect ratios, quality settings, transparency behaviour, reference-image limits, a failure-mode → fix table, and the vectorisation pipeline. Read before writing run settings.
 - `references/palettes.md` — the swatch-card technique for colour fidelity, ready-made scheme templates by product category, dark-mode variants, and accessibility checks. Read when the user supplies no palette or when colour fidelity is critical.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*

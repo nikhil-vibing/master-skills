@@ -1,7 +1,7 @@
 ---
 name: community-platform-strategist
 description: Industry-intelligence and strategy engine for the online community platform market — white-label, creator-economy, and enterprise customer-community products, across global and Indian markets. Use whenever the user is building, positioning, analyzing, or competing in the community platform space and wants grounded reasoning, not generic advice. Triggers include how to position a community platform, who competes with a given platform, how creators earn stable monthly income, why members stay or churn, what retention mechanics work, reverse-engineering a platform, how the India or mobile market differs, which monetization model to use, how much operational headache a community is, what automations managers use, and comparisons like Circle vs Skool vs Mighty vs Graphy vs TagMango. Also community UX, take-rate economics, segmentation by vertical, and the Apple or Google in-app-purchase tax. Covers mobile-first community products. Use it for community platform decisions needing industry grounding.
-license: "CC-BY-NC-4.0. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing). Credit required: Made by Nikhil Tharwal (https://github.com/nikhil-vibing). Non-commercial use only; commercial use or sale requires written permission. https://creativecommons.org/licenses/by-nc/4.0/"
+license: "MIT. Copyright (c) 2026 Nikhil Tharwal (github.com/nikhil-vibing)."
 metadata:
   author: "Nikhil Tharwal"
   github: "nikhil-vibing"
@@ -80,4 +80,4 @@ Read the file that matches the lens the question is leaning on. Each is a 2025�
 - **`references/creator-economics.md`** — monetization model families, the churn-adjusted MRR/LTV math, the full take-rate table, and documented creator-earnings benchmarks with provenance and caveats. Start here for "how do creators earn stable monthly income / what fee model should I use."
 - **`references/india-mobile.md`** — the Indian market deep dive, the mobile-app ecosystem, and the Apple/Google in-app-purchase tax mechanics with the conversion-vs-margin tradeoff and the hybrid-checkout strategy. Start here whenever the context is India or mobile-first.
 
-*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · © 2026 · Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit required, non-commercial use only.*
+*Made by Nikhil Tharwal · [github.com/nikhil-vibing](https://github.com/nikhil-vibing) · MIT License*
