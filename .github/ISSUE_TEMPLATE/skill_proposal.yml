@@ -1,0 +1,50 @@
+name: New skill or improvement
+description: Propose a new skill, or a substantial change to an existing one.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please agree on the scope here before writing a pull request for a new skill.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Proposal type
+      options:
+        - New skill
+        - Substantial change to an existing skill
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Product & UX Design
+        - Design Workflow & Handoff
+        - Brand Identity & Art Direction
+        - Advertising & Creative
+        - Content & Copywriting
+        - Strategy & Growth
+        - Research & Learning
+        - None of these fit
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do?
+      description: The job it does and who it's for. Name the existing skill if this is a change.
+    validations:
+      required: true
+  - type: textarea
+    id: prompts
+    attributes:
+      label: Example requests
+      description: Three to five things a person would type that should trigger it, and one or two that shouldn't.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and practitioners
+      description: Whose documented methods would it be built on? Links help.

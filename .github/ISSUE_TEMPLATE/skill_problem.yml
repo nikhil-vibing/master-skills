@@ -1,0 +1,54 @@
+name: Skill problem
+description: A skill triggered wrongly, missed a request, or gave wrong or outdated guidance.
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: The skill's folder name.
+      placeholder: e.g. design-transformer
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - It didn't trigger when it should have
+        - It triggered when it shouldn't have
+        - The guidance was wrong or out of date
+        - A script or reference file is broken
+        - It won't install or upload
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked
+      description: The request you gave Claude. Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where
+      options:
+        - Claude Code (installed as a plugin)
+        - Claude Code (copied into a skills folder)
+        - claude.ai or the desktop app
+        - Claude API
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: e.g. Claude Sonnet
