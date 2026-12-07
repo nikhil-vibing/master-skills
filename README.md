@@ -1,4 +1,4 @@
-# Creative Studio Skills
+# Creative Master Skills
 
 **Agent Skills for Claude, built on the documented methods of the best practitioners in product design, branding, advertising, content, strategy and research.**
 

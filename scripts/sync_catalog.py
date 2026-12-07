@@ -106,7 +106,7 @@ def build_marketplace(text: str, cats: list[dict]) -> str:
 
 def build_llms(cats: list[dict]) -> str:
     out = [
-        "# Creative Studio Skills",
+        "# Creative Master Skills",
         "",
         "> Agent Skills for Claude (SKILL.md format), built on the documented methods of proven "
         "practitioners. They cover product and UX design, design workflow and handoff, brand identity and "

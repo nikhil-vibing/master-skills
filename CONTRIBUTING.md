@@ -1,4 +1,4 @@
-# Contributing to Creative Studio Skills
+# Contributing to Creative Master Skills
 
 Thanks for helping improve these skills. This guide covers how to report problems, improve an existing skill, and add a new one.
 

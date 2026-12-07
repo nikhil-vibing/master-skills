@@ -1,4 +1,4 @@
-# Creative Studio Skills
+# Creative Master Skills
 
 > Agent Skills for Claude (SKILL.md format), built on the documented methods of proven practitioners. They cover product and UX design, design workflow and handoff, brand identity and art direction, advertising, content and copywriting, strategy and growth, and research. Install them as Claude Code plugins, upload them to claude.ai, or use them with any agent that supports Agent Skills.
 
