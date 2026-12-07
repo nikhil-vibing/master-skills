@@ -5,6 +5,14 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Validate skills](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml)
 
+<p align="center">
+  <img src="assets/banner/banner.jpg" width="100%" alt="A gold-leaf Japanese folding-screen panorama of a city of creative studios. A central library tower unrolls a paper scroll that becomes the road through districts for strategy, brand, product design, workflow, writing and advertising, each filled with small scenes of people at work.">
+</p>
+
+<p align="center"><b>Visual Description of all Creative Master Skills</b></p>
+
+<p align="center"><sub>Painted in the style of a Momoyama-era Japanese gold-leaf folding screen, seen from above with the roofs lifted off so you can look inside every workshop. At the centre, the Hall of Masters unrolls a scroll that becomes the road through each district, and every skill appears along it as a small scene of people at work.</sub></p>
+
 Each skill packages a way of working that a field has already proven: the people who mastered it, the patterns they share, and the checks that separate considered work from generic output. Claude reads only a skill's short description until a request calls for it, so you can install a whole category and pay almost nothing until a skill is actually used.
 
 Use them as Claude Code plugins, upload them to claude.ai, or load them into any agent that supports the Agent Skills (`SKILL.md`) format.
