@@ -1,0 +1,162 @@
+/* ============================================================================
+   dashboard-designer — design tokens (light + dark)
+   ----------------------------------------------------------------------------
+   A premium, accessible starter token set for financial dashboards.
+   - Components reference tokens ONLY (never raw hex).
+   - Accent is emerald here (revenue/finance default). Swap --accent-* for the
+     brand color, keeping the DARK value lighter and the LIGHT value darker so
+     both clear WCAG (4.5:1 text / 3:1 UI).
+   - Verify every pair in a contrast checker after theming, INCLUDING against
+     the elevated surfaces (--surface-raised / --surface-overlay).
+   ============================================================================ */
+
+:root {
+  /* Spacing scale — 4px base, 8px rhythm. Only use these. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-8: 48px;
+  --space-10: 64px;
+
+  /* Radius — pick ONE primary and use it everywhere. */
+  --radius-sm: 8px;
+  --radius:    12px;   /* primary */
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Type scale */
+  --font-sans: "Inter", "IBM Plex Sans", -apple-system, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", ui-monospace, monospace;
+  --text-micro: 12px;   /* uppercase labels */
+  --text-caption: 12px;
+  --text-body: 15px;
+  --text-subhead: 18px;
+  --text-section: 24px;
+  --text-kpi: 34px;     /* hero KPI value; scale 28–48 per context */
+  --text-display: 56px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 240ms;
+}
+
+/* ----- LIGHT THEME (default) ------------------------------------------------ */
+:root,
+[data-theme="light"] {
+  --surface-base:    #F7F8FA;  /* page canvas (off-white so cards separate) */
+  --surface-raised:  #FFFFFF;  /* cards, sidebar */
+  --surface-overlay: #FFFFFF;  /* modals/dropdowns (add shadow) */
+  --surface-hover:   #F1F5F9;
+
+  --text-primary:    #0F172A;  /* navy-ink, not pure black */
+  --text-secondary:  #334155;
+  --text-muted:      #6B7280;
+
+  --border-subtle:   #E5E7EB;
+  --border-strong:   #D1D5DB;
+
+  --accent:          #047857;  /* emerald-700 — ~5.5:1 on white */
+  --accent-hover:    #065F46;
+  --accent-contrast: #FFFFFF;  /* text on accent fills */
+
+  --positive:        #047857;  /* gain (pair with +/▲, never color alone) */
+  --negative:        #DC2626;  /* loss (red-600) */
+  --warning:         #D97706;  /* amber-600 */
+
+  --focus-ring:      #047857;
+
+  --shadow-card: 0 1px 2px rgba(16,24,40,0.06), 0 1px 3px rgba(16,24,40,0.10);
+  --shadow-overlay: 0 8px 24px rgba(16,24,40,0.12);
+}
+
+/* ----- DARK THEME ----------------------------------------------------------- */
+[data-theme="dark"] {
+  --surface-base:    #0A0A0A;  /* near-black, never #000 */
+  --surface-raised:  #141414;  /* ~+4% L */
+  --surface-overlay: #1C1C1C;  /* ~+7% L */
+  --surface-hover:   #1F1F1F;
+
+  --text-primary:    #EDEDED;  /* off-white, never #FFF (avoids halation) */
+  --text-secondary:  #A1A1AA;
+  --text-muted:      #71717A;
+
+  --border-subtle:   rgba(255,255,255,0.08);
+  --border-strong:   rgba(255,255,255,0.14);
+
+  --accent:          #34D399;  /* emerald-400 — ~10:1 on #0A0A0A */
+  --accent-hover:    #6EE7B7;
+  --accent-contrast: #052E1B;  /* dark text on the bright accent fill */
+
+  --positive:        #34D399;  /* gain (pair with +/▲) */
+  --negative:        #EF4444;  /* loss (red-500) */
+  --warning:         #FBBF24;  /* amber-400 */
+
+  --focus-ring:      #34D399;
+
+  /* Elevation in dark = lighter surfaces + hairline borders, NOT shadows.
+     Keep these near-invisible; rely on --surface-* + --border-* for depth. */
+  --shadow-card: 0 0 0 1px var(--border-subtle);
+  --shadow-overlay: 0 8px 24px rgba(0,0,0,0.5);
+}
+
+/* Follow the OS by default; the [data-theme] attribute (user override) wins. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --surface-base:#0A0A0A; --surface-raised:#141414; --surface-overlay:#1C1C1C; --surface-hover:#1F1F1F;
+    --text-primary:#EDEDED; --text-secondary:#A1A1AA; --text-muted:#71717A;
+    --border-subtle:rgba(255,255,255,0.08); --border-strong:rgba(255,255,255,0.14);
+    --accent:#34D399; --accent-hover:#6EE7B7; --accent-contrast:#052E1B;
+    --positive:#34D399; --negative:#EF4444; --warning:#FBBF24; --focus-ring:#34D399;
+    --shadow-card:0 0 0 1px rgba(255,255,255,0.08); --shadow-overlay:0 8px 24px rgba(0,0,0,0.5);
+  }
+}
+
+/* ----- Base primitives ------------------------------------------------------ */
+body {
+  background: var(--surface-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+}
+
+/* Every number, everywhere: tabular lining figures so money aligns. */
+.numeric, .kpi-value, td.num, th.num, .tabular {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+td.num, th.num { text-align: right; }   /* right-align numeric columns */
+
+.card {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+}
+
+.kpi-label {
+  font-size: var(--text-micro);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.kpi-value {
+  font-size: var(--text-kpi);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.delta-up   { color: var(--positive); }  /* ALWAYS render with a + / ▲ too */
+.delta-down { color: var(--negative); }  /* ALWAYS render with a − / ▼ too */
+
+/* Visible, theme-agnostic focus ring (≥3:1 on any background). */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
