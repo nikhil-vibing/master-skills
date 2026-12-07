@@ -1,0 +1,110 @@
+{
+  "name": "master-skills",
+  "owner": {
+    "name": "Nikhil Tharwal"
+  },
+  "metadata": {
+    "description": "Agent Skills for product design, brand, advertising, content, strategy and research, built on the documented methods of each field's best practitioners.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "product-design",
+      "description": "Product & UX Design: Designing, critiquing and auditing app and web interfaces: mobile UX, interface states, conventions, dashboards, consoles, accessibility, sound and user research.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/product-design/mobile-design-mind",
+        "./skills/product-design/core-loop-mobile",
+        "./skills/product-design/design-transformer",
+        "./skills/product-design/visual-first-ui",
+        "./skills/product-design/empty-state-architect",
+        "./skills/product-design/habit-harness",
+        "./skills/product-design/thumb-reach-focus-audit",
+        "./skills/product-design/dashboard-designer",
+        "./skills/product-design/admin-console-architect",
+        "./skills/product-design/api-to-frontend",
+        "./skills/product-design/ui-sound-designer",
+        "./skills/product-design/user-researcher"
+      ]
+    },
+    {
+      "name": "design-workflow",
+      "description": "Design Workflow & Handoff: Running design work with AI agents and tools: project context, multi-variant prototyping, scope control and developer handoff.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/design-workflow/project-soul",
+        "./skills/design-workflow/eve-prototypes",
+        "./skills/design-workflow/design-scope-guard",
+        "./skills/design-workflow/design-handoff-checklist"
+      ]
+    },
+    {
+      "name": "brand-identity",
+      "description": "Brand Identity & Art Direction: Visual direction, identity systems, logo method and illustration, from art-directorial judgment to production-ready prompts.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/brand-identity/art-director",
+        "./skills/brand-identity/brand-builder-v2",
+        "./skills/brand-identity/paul-rand-art",
+        "./skills/brand-identity/flat-illustration-prompter",
+        "./skills/brand-identity/wallpaper-calendar-designer"
+      ]
+    },
+    {
+      "name": "advertising",
+      "description": "Advertising & Creative: Finding big ideas and turning them into ads: campaign concepts, creative evaluation, ad scripts and direction for UGC and AI video.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/advertising/ad-idea-engine",
+        "./skills/advertising/creative-mind",
+        "./skills/advertising/creative-director",
+        "./skills/advertising/d2c-story-ads",
+        "./skills/advertising/ad-director",
+        "./skills/advertising/ad-director-new"
+      ]
+    },
+    {
+      "name": "content-writing",
+      "description": "Content & Copywriting: Writing that performs: brand copy, social content systems, scripts, letters, and rewriting text so it reads as human.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/content-writing/copywriter",
+        "./skills/content-writing/ai-content-engine",
+        "./skills/content-writing/content-engineer",
+        "./skills/content-writing/linkedin-scripter",
+        "./skills/content-writing/storyteller-engine",
+        "./skills/content-writing/moving-letter",
+        "./skills/content-writing/humanize-text",
+        "./skills/content-writing/humanize-docx"
+      ]
+    },
+    {
+      "name": "strategy-growth",
+      "description": "Strategy & Growth: Business diagnosis, market strategy and retention design for products and communities.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/strategy-growth/business-optimiser",
+        "./skills/strategy-growth/community-platform-strategist",
+        "./skills/strategy-growth/engagement-loop-architect"
+      ]
+    },
+    {
+      "name": "research-learning",
+      "description": "Research & Learning: Getting better answers and learning faster: master-pattern research, expert prompting, Reddit evidence and exam answer-writing.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/research-learning/master",
+        "./skills/research-learning/world-builder",
+        "./skills/research-learning/gemini-reddit",
+        "./skills/research-learning/upsc-answer-architect"
+      ]
+    }
+  ]
+}
