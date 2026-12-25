@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "product-design",
-      "description": "Product & UX Design: Designing, critiquing and auditing app and web interfaces: mobile UX, interface states, conventions, dashboards, consoles, accessibility, sound and user research.",
+      "description": "Product & UX Design: Designing, critiquing and auditing app and web interfaces: mobile UX, interface states, conventions, dashboards, consoles, paywalls, accessibility, sound and user research.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -22,6 +22,7 @@
         "./skills/product-design/habit-harness",
         "./skills/product-design/thumb-reach-focus-audit",
         "./skills/product-design/dashboard-designer",
+        "./skills/product-design/paywall-auditor",
         "./skills/product-design/admin-console-architect",
         "./skills/product-design/api-to-frontend",
         "./skills/product-design/ui-sound-designer",
@@ -48,6 +49,7 @@
       "skills": [
         "./skills/brand-identity/art-director",
         "./skills/brand-identity/brand-builder-v2",
+        "./skills/brand-identity/ragged-edge-method",
         "./skills/brand-identity/paul-rand-art",
         "./skills/brand-identity/flat-illustration-prompter",
         "./skills/brand-identity/wallpaper-calendar-designer"
@@ -85,24 +87,27 @@
     },
     {
       "name": "strategy-growth",
-      "description": "Strategy & Growth: Business diagnosis, market strategy and retention design for products and communities.",
+      "description": "Strategy & Growth: Business diagnosis, market strategy, marketing systems, product focus and retention design for products and communities.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/strategy-growth/business-optimiser",
+        "./skills/strategy-growth/marketing-engineer",
+        "./skills/strategy-growth/product-focus-judge",
         "./skills/strategy-growth/community-platform-strategist",
         "./skills/strategy-growth/engagement-loop-architect"
       ]
     },
     {
       "name": "research-learning",
-      "description": "Research & Learning: Getting better answers and learning faster: master-pattern research, expert prompting, Reddit evidence and exam answer-writing.",
+      "description": "Research & Learning: Getting better answers and learning faster: master-pattern research, expert prompting, Reddit evidence, exam answer-writing and turning software into readable specs.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/research-learning/master",
         "./skills/research-learning/world-builder",
         "./skills/research-learning/gemini-reddit",
+        "./skills/research-learning/binary-to-spec",
         "./skills/research-learning/upsc-answer-architect"
       ]
     }

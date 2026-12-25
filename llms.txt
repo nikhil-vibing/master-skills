@@ -23,6 +23,7 @@ Notes for AI agents:
 - [habit-harness](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/habit-harness/SKILL.md): Checks designs against the digital conventions users already know (Jakob's Law), with platform and regional variants.
 - [thumb-reach-focus-audit](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/thumb-reach-focus-audit/SKILL.md): Audits mobile screens for one-handed thumb reach, target sizes and cognitive-load friendliness.
 - [dashboard-designer](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/dashboard-designer/SKILL.md): A design system for premium, accessible financial and data dashboards in the spirit of Stripe, Mercury, Ramp and Linear.
+- [paywall-auditor](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/paywall-auditor/SKILL.md): Audits subscription paywalls for value, price, trial risk, friction and store compliance, then returns a score and ranked fixes.
 - [admin-console-architect](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/admin-console-architect/SKILL.md): Designs or audits admin and back-office consoles: IA, roles, emergency controls, KPIs and onboarding.
 - [api-to-frontend](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/api-to-frontend/SKILL.md): Studies a backend, API or schema and derives the IA, flows, permissions and UI for its frontend.
 - [ui-sound-designer](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/product-design/ui-sound-designer/SKILL.md): Plans, specifies, generates and wires in UI sounds (earcons), including where an app should stay silent.
@@ -39,6 +40,7 @@ Notes for AI agents:
 
 - [art-director](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/art-director/SKILL.md): Art-directorial judgment drawn from 13 modern masters for any visual or brand decision: direction, critique and taste.
 - [brand-builder-v2](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/brand-builder-v2/SKILL.md): Builds a complete brand identity: positioning, emotional foundation, visual system and guidelines.
+- [ragged-edge-method](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/ragged-edge-method/SKILL.md): Brands a software product around one committed idea, following the documented process of the agency Ragged Edge.
 - [paul-rand-art](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/paul-rand-art/SKILL.md): Paul Rand's reconstructed decision process for designing, critiquing and presenting logos and identity marks.
 - [flat-illustration-prompter](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/flat-illustration-prompter/SKILL.md): Writes production-ready image-generation prompts for flat vector and SaaS-style illustration.
 - [wallpaper-calendar-designer](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/brand-identity/wallpaper-calendar-designer/SKILL.md): Designs and art-directs premium, wall-worthy calendars, from concept through print production.
@@ -66,6 +68,8 @@ Notes for AI agents:
 ## Strategy & Growth
 
 - [business-optimiser](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/strategy-growth/business-optimiser/SKILL.md): Runs a consultancy-grade business optimisation engagement, from discovery interviews to a quantified plan.
+- [marketing-engineer](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/strategy-growth/marketing-engineer/SKILL.md): Runs marketing as one connected system: customer language, one tracked idea across every channel, then keep, change or stop.
+- [product-focus-judge](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/strategy-growth/product-focus-judge/SKILL.md): Judges a product against the patterns of single-job winners and gives every feature a keep, deepen, fold, park or cut verdict.
 - [community-platform-strategist](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/strategy-growth/community-platform-strategist/SKILL.md): Market intelligence and strategy for white-label, creator-economy and enterprise community platforms.
 - [engagement-loop-architect](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/strategy-growth/engagement-loop-architect/SKILL.md): Designs retention and habit loops for consumer apps, and audits them for dark patterns and regulatory risk.
 
@@ -74,6 +78,7 @@ Notes for AI agents:
 - [master](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/research-learning/master/SKILL.md): Finds the proven masters of any field, extracts the patterns they share and applies them to your goal.
 - [world-builder](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/research-learning/world-builder/SKILL.md): Rewrites a question into a "world-built" prompt that draws expert-native answers out of an LLM.
 - [gemini-reddit](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/research-learning/gemini-reddit/SKILL.md): Brings Reddit's lived-experience evidence into research by routing it through Gemini Deep Research.
+- [binary-to-spec](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/research-learning/binary-to-spec/SKILL.md): Turns a compiled program or recorded web app you may lawfully analyse into an evidence-backed, readable spec.
 - [upsc-answer-architect](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/skills/research-learning/upsc-answer-architect/SKILL.md): Plans and critiques UPSC Civil Services Mains answers the way examiners and top rankers do.
 
 ## Optional

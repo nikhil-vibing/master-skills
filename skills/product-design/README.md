@@ -1,6 +1,6 @@
 # Product & UX Design
 
-Designing, critiquing and auditing app and web interfaces: mobile UX, interface states, conventions, dashboards, consoles, accessibility, sound and user research.
+Designing, critiquing and auditing app and web interfaces: mobile UX, interface states, conventions, dashboards, consoles, paywalls, accessibility, sound and user research.
 
 | Skill | What it does |
 | --- | --- |
@@ -12,6 +12,7 @@ Designing, critiquing and auditing app and web interfaces: mobile UX, interface 
 | [`habit-harness`](./habit-harness/) | Checks designs against the digital conventions users already know (Jakob's Law), with platform and regional variants. |
 | [`thumb-reach-focus-audit`](./thumb-reach-focus-audit/) | Audits mobile screens for one-handed thumb reach, target sizes and cognitive-load friendliness. |
 | [`dashboard-designer`](./dashboard-designer/) | A design system for premium, accessible financial and data dashboards in the spirit of Stripe, Mercury, Ramp and Linear. |
+| [`paywall-auditor`](./paywall-auditor/) | Audits subscription paywalls for value, price, trial risk, friction and store compliance, then returns a score and ranked fixes. |
 | [`admin-console-architect`](./admin-console-architect/) | Designs or audits admin and back-office consoles: IA, roles, emergency controls, KPIs and onboarding. |
 | [`api-to-frontend`](./api-to-frontend/) | Studies a backend, API or schema and derives the IA, flows, permissions and UI for its frontend. |
 | [`ui-sound-designer`](./ui-sound-designer/) | Plans, specifies, generates and wires in UI sounds (earcons), including where an app should stay silent. |
