@@ -17,6 +17,7 @@
         "./skills/product-design/mobile-design-mind",
         "./skills/product-design/core-loop-mobile",
         "./skills/product-design/design-transformer",
+        "./skills/product-design/five-lens-ui",
         "./skills/product-design/visual-first-ui",
         "./skills/product-design/empty-state-architect",
         "./skills/product-design/habit-harness",
@@ -27,6 +28,11 @@
         "./skills/product-design/api-to-frontend",
         "./skills/product-design/ui-sound-designer",
         "./skills/product-design/user-researcher"
+      ],
+      "agents": [
+        "./subagents/mobile-ux-designer.md",
+        "./subagents/product-architect.md",
+        "./subagents/ui-designer.md"
       ]
     },
     {
@@ -39,6 +45,9 @@
         "./skills/design-workflow/eve-prototypes",
         "./skills/design-workflow/design-scope-guard",
         "./skills/design-workflow/design-handoff-checklist"
+      ],
+      "agents": [
+        "./subagents/design-ops.md"
       ]
     },
     {
@@ -53,6 +62,9 @@
         "./skills/brand-identity/paul-rand-art",
         "./skills/brand-identity/flat-illustration-prompter",
         "./skills/brand-identity/wallpaper-calendar-designer"
+      ],
+      "agents": [
+        "./subagents/brand-designer.md"
       ]
     },
     {
@@ -67,6 +79,9 @@
         "./skills/advertising/d2c-story-ads",
         "./skills/advertising/ad-director",
         "./skills/advertising/ad-director-new"
+      ],
+      "agents": [
+        "./subagents/ad-creative.md"
       ]
     },
     {
@@ -83,32 +98,45 @@
         "./skills/content-writing/moving-letter",
         "./skills/content-writing/humanize-text",
         "./skills/content-writing/humanize-docx"
+      ],
+      "agents": [
+        "./subagents/content-producer.md",
+        "./subagents/copy-editor.md"
       ]
     },
     {
       "name": "strategy-growth",
-      "description": "Strategy & Growth: Business diagnosis, market strategy, marketing systems, product focus and retention design for products and communities.",
+      "description": "Strategy & Growth: Business diagnosis, idea and forecast judging, market strategy, marketing systems, product focus and retention design for products and communities.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/strategy-growth/business-optimiser",
         "./skills/strategy-growth/marketing-engineer",
         "./skills/strategy-growth/product-focus-judge",
+        "./skills/strategy-growth/munger-judge",
         "./skills/strategy-growth/community-platform-strategist",
         "./skills/strategy-growth/engagement-loop-architect"
+      ],
+      "agents": [
+        "./subagents/business-judge.md",
+        "./subagents/growth-strategist.md"
       ]
     },
     {
       "name": "research-learning",
-      "description": "Research & Learning: Getting better answers and learning faster: master-pattern research, expert prompting, Reddit evidence, exam answer-writing and turning software into readable specs.",
+      "description": "Research & Learning: Getting better answers and learning faster: master-pattern research, the core ideas of a field, expert prompting, Reddit evidence, exam answer-writing and turning software into readable specs.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/research-learning/master",
+        "./skills/research-learning/f-pillars",
         "./skills/research-learning/world-builder",
         "./skills/research-learning/gemini-reddit",
         "./skills/research-learning/binary-to-spec",
         "./skills/research-learning/upsc-answer-architect"
+      ],
+      "agents": [
+        "./subagents/researcher.md"
       ]
     }
   ]

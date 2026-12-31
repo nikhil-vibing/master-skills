@@ -84,8 +84,9 @@ Only `name`, `description`, `license`, `compatibility`, `allowed-tools` and `met
 
 1. Create `skills/<category>/<skill-name>/SKILL.md` with the header above.
 2. Add a row for it to `skills/<category>/README.md`. The category README is the source of truth for the catalog.
-3. Run `python scripts/sync_catalog.py`. It updates the catalog in `README.md`, the plugin list in `.claude-plugin/marketplace.json`, and `llms.txt`. Don't edit those sections by hand.
-4. Run `python scripts/validate.py`. It reports anything you missed.
+3. Add a line for it to the best-fitting agent in `subagents/`, in the form ``- `your-skill-name`: when to use it``. Every skill belongs to exactly one agent, from the same category.
+4. Run `python scripts/sync_catalog.py`. It updates the catalog and agent table in `README.md`, the plugin list in `.claude-plugin/marketplace.json`, and `llms.txt`. Don't edit those sections by hand.
+5. Run `python scripts/validate.py`. It reports anything you missed.
 
 Using an AI coding agent to help? Point it at [AGENTS.md](AGENTS.md).
 

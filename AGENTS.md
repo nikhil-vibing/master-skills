@@ -6,7 +6,9 @@ Guidance for AI coding agents (Claude Code, Codex, Cursor and others) working in
 
 A collection of Agent Skills. Each skill is a folder at `skills/<category>/<skill-name>/` with a `SKILL.md` (YAML header plus instructions) and optional `references/`, `scripts/` and `assets/`. Each category is also a Claude Code plugin.
 
-The category READMEs (`skills/<category>/README.md`) are the source of truth for which skills belong to a category and for their one-line summaries. `scripts/sync_catalog.py` generates everything else from them.
+Each `subagents/<agent>.md` is a Claude Code agent that groups related skills from one category. Every skill belongs to exactly one agent. The folder is not called `agents/` because all plugins share the repository root, and Claude Code would then load every agent into every plugin.
+
+The category READMEs (`skills/<category>/README.md`) are the source of truth for which skills belong to a category and for their one-line summaries. `scripts/sync_catalog.py` generates everything else from them and from the agent files.
 
 ## Commands
 
@@ -23,17 +25,18 @@ Run `validate.py` and `sync_catalog.py --check` before you finish. CI runs both.
 
 ## Generated files: don't edit by hand
 
-- `README.md`, between `<!-- catalog:start -->`/`<!-- catalog:end -->` and `<!-- plugins:start -->`/`<!-- plugins:end -->`
+- `README.md`, between `<!-- catalog:start -->`/`<!-- catalog:end -->`, `<!-- agents:start -->`/`<!-- agents:end -->` and `<!-- plugins:start -->`/`<!-- plugins:end -->`
 - the `plugins` list in `.claude-plugin/marketplace.json`
 - `llms.txt`
 
-Change the category README instead, then run `python scripts/sync_catalog.py`.
+Change the category README or the agent file instead, then run `python scripts/sync_catalog.py`.
 
 ## Adding a skill
 
 1. Create `skills/<category>/<skill-name>/SKILL.md`. The folder name must equal `name`.
 2. Add a row to `skills/<category>/README.md`: ``| [`skill-name`](./skill-name/) | One-line summary. |``
-3. Run `python scripts/sync_catalog.py`, then `python scripts/validate.py`.
+3. Add a line to the best-fitting agent in `subagents/`: ``- `skill-name`: when to use it``
+4. Run `python scripts/sync_catalog.py`, then `python scripts/validate.py`.
 
 New categories need the maintainer's agreement in an issue first.
 

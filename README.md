@@ -32,6 +32,7 @@ Using claude.ai instead? See [Claude apps](#claude-apps-claudeai-and-desktop). I
 
 - [Quick start](#quick-start)
 - [What is a skill?](#what-is-a-skill)
+- [Agents](#agents)
 - [Skill catalog](#skill-catalog)
 - [Installation](#installation)
 - [Using the skills](#using-the-skills)
@@ -43,6 +44,28 @@ Using claude.ai instead? See [Claude apps](#claude-apps-claudeai-and-desktop). I
 ## What is a skill?
 
 A skill is a folder with a `SKILL.md` file: a YAML header that tells Claude what the skill does and when to use it, followed by the instructions themselves. Larger skills add `references/` (detail loaded only when needed), `scripts/` and `assets/`. Skills follow the open Agent Skills format and work in Claude Code, the Claude apps and the Claude API.
+
+## Agents
+
+An agent is a specialist that groups related skills. You hand it a job, it works in its own context, loads the skill that fits and returns the result. Every skill belongs to one agent, and each agent installs with its category's plugin.
+
+<!-- agents:start -->
+| Agent | What it does | Skills it uses | Plugin |
+| --- | --- | --- | --- |
+| [`mobile-ux-designer`](subagents/mobile-ux-designer.md) | Designs and audits how a mobile app works: flows, navigation, conventions, thumb reach, empty and error states, content apps and paywalls. | [`mobile-design-mind`](skills/product-design/mobile-design-mind/), [`core-loop-mobile`](skills/product-design/core-loop-mobile/), [`habit-harness`](skills/product-design/habit-harness/), [`thumb-reach-focus-audit`](skills/product-design/thumb-reach-focus-audit/), [`empty-state-architect`](skills/product-design/empty-state-architect/), [`paywall-auditor`](skills/product-design/paywall-auditor/) | `product-design` |
+| [`product-architect`](subagents/product-architect.md) | Works out what to build and how it is structured before visual design: user research, turning an API or schema into screens, dashboards, and admin or back-office consoles. | [`user-researcher`](skills/product-design/user-researcher/), [`api-to-frontend`](skills/product-design/api-to-frontend/), [`dashboard-designer`](skills/product-design/dashboard-designer/), [`admin-console-architect`](skills/product-design/admin-console-architect/) | `product-design` |
+| [`ui-designer`](subagents/ui-designer.md) | Makes app and web screens look and feel professional: visual hierarchy, spacing, type, light and glass, fewer words, UI sound. | [`design-transformer`](skills/product-design/design-transformer/), [`five-lens-ui`](skills/product-design/five-lens-ui/), [`visual-first-ui`](skills/product-design/visual-first-ui/), [`ui-sound-designer`](skills/product-design/ui-sound-designer/) | `product-design` |
+| [`design-ops`](subagents/design-ops.md) | Runs design work with AI tools from start to handoff: writes the project's soul.md, explores many prototype directions, stops scope creep and prepares the developer handoff. | [`project-soul`](skills/design-workflow/project-soul/), [`eve-prototypes`](skills/design-workflow/eve-prototypes/), [`design-scope-guard`](skills/design-workflow/design-scope-guard/), [`design-handoff-checklist`](skills/design-workflow/design-handoff-checklist/) | `design-workflow` |
+| [`brand-designer`](subagents/brand-designer.md) | Sets visual direction and builds brands: positioning, brand idea, identity systems, logos, illustration prompts and print calendars. | [`art-director`](skills/brand-identity/art-director/), [`brand-builder-v2`](skills/brand-identity/brand-builder-v2/), [`ragged-edge-method`](skills/brand-identity/ragged-edge-method/), [`paul-rand-art`](skills/brand-identity/paul-rand-art/), [`flat-illustration-prompter`](skills/brand-identity/flat-illustration-prompter/), [`wallpaper-calendar-designer`](skills/brand-identity/wallpaper-calendar-designer/) | `brand-identity` |
+| [`ad-creative`](subagents/ad-creative.md) | Finds advertising ideas and turns them into ads: campaign concepts, creative evaluation, D2C scripts, UGC and AI video direction. | [`ad-idea-engine`](skills/advertising/ad-idea-engine/), [`creative-mind`](skills/advertising/creative-mind/), [`creative-director`](skills/advertising/creative-director/), [`d2c-story-ads`](skills/advertising/d2c-story-ads/), [`ad-director`](skills/advertising/ad-director/), [`ad-director-new`](skills/advertising/ad-director-new/) | `advertising` |
+| [`content-producer`](subagents/content-producer.md) | Plans and scripts content for social and video: content systems, format bibles, LinkedIn posts and short explainer videos. | [`ai-content-engine`](skills/content-writing/ai-content-engine/), [`content-engineer`](skills/content-writing/content-engineer/), [`linkedin-scripter`](skills/content-writing/linkedin-scripter/), [`storyteller-engine`](skills/content-writing/storyteller-engine/) | `content-writing` |
+| [`copy-editor`](subagents/copy-editor.md) | Writes brand copy and rewrites existing text so it sounds human: copy decks, landing pages, taglines, personal letters, and cleaning up AI-sounding text or Word documents. | [`copywriter`](skills/content-writing/copywriter/), [`moving-letter`](skills/content-writing/moving-letter/), [`humanize-text`](skills/content-writing/humanize-text/), [`humanize-docx`](skills/content-writing/humanize-docx/) | `content-writing` |
+| [`business-judge`](subagents/business-judge.md) | Judges whether a business idea, plan, forecast or product is sound and says what to change: verdict with odds, feature keep-or-cut calls, and full business diagnosis. | [`munger-judge`](skills/strategy-growth/munger-judge/), [`product-focus-judge`](skills/strategy-growth/product-focus-judge/), [`business-optimiser`](skills/strategy-growth/business-optimiser/) | `strategy-growth` |
+| [`growth-strategist`](subagents/growth-strategist.md) | Plans how a product or community grows and keeps people: marketing systems, community platform strategy, retention and habit loops, dark-pattern risk. | [`marketing-engineer`](skills/strategy-growth/marketing-engineer/), [`community-platform-strategist`](skills/strategy-growth/community-platform-strategist/), [`engagement-loop-architect`](skills/strategy-growth/engagement-loop-architect/) | `strategy-growth` |
+| [`researcher`](subagents/researcher.md) | Researches and explains: how the best in a field work, the core ideas of a subject, Reddit evidence, expert-level prompts, specs from software you may lawfully analyse, and UPSC answers. | [`master`](skills/research-learning/master/), [`f-pillars`](skills/research-learning/f-pillars/), [`world-builder`](skills/research-learning/world-builder/), [`gemini-reddit`](skills/research-learning/gemini-reddit/), [`binary-to-spec`](skills/research-learning/binary-to-spec/), [`upsc-answer-architect`](skills/research-learning/upsc-answer-architect/) | `research-learning` |
+<!-- agents:end -->
+
+Ask for one by name (*"Use the business-judge agent on this plan"*) or let Claude choose. To install agents without the plugins, see [Agents on their own](#agents-on-their-own).
 
 ## Skill catalog
 
@@ -58,6 +81,7 @@ Designing, critiquing and auditing app and web interfaces: mobile UX, interface 
 | [`mobile-design-mind`](skills/product-design/mobile-design-mind/) | Critiques and guides mobile screens, flows and information architecture through the lenses of 13 product-design masters. |
 | [`core-loop-mobile`](skills/product-design/core-loop-mobile/) | Audits, redesigns or designs content-heavy mobile apps against the 10-pillar Core-Loop Framework. |
 | [`design-transformer`](skills/product-design/design-transformer/) | Turns generic, AI-looking apps and sites into clean, native-feeling UI, backed by PRODUCT.md and DESIGN.md context files. |
+| [`five-lens-ui`](skills/product-design/five-lens-ui/) | Audits or redesigns iOS and Android screens through five craft lenses: hierarchy, 8-point spacing, type scale, light and glass. |
 | [`visual-first-ui`](skills/product-design/visual-first-ui/) | Designs screens that communicate through components, icons, colour and state instead of paragraphs of copy. |
 | [`empty-state-architect`](skills/product-design/empty-state-architect/) | Designs every empty, first-run, loading, error and offline state so a product never looks dead on day one. |
 | [`habit-harness`](skills/product-design/habit-harness/) | Checks designs against the digital conventions users already know (Jakob's Law), with platform and regional variants. |
@@ -123,23 +147,25 @@ Writing that performs: brand copy, social content systems, scripts, letters, and
 
 ### Strategy & Growth
 
-Business diagnosis, market strategy, marketing systems, product focus and retention design for products and communities. · [`skills/strategy-growth/`](skills/strategy-growth/)
+Business diagnosis, idea and forecast judging, market strategy, marketing systems, product focus and retention design for products and communities. · [`skills/strategy-growth/`](skills/strategy-growth/)
 
 | Skill | What it does |
 | --- | --- |
 | [`business-optimiser`](skills/strategy-growth/business-optimiser/) | Runs a consultancy-grade business optimisation engagement, from discovery interviews to a quantified plan. |
 | [`marketing-engineer`](skills/strategy-growth/marketing-engineer/) | Runs marketing as one connected system: customer language, one tracked idea across every channel, then keep, change or stop. |
 | [`product-focus-judge`](skills/strategy-growth/product-focus-judge/) | Judges a product against the patterns of single-job winners and gives every feature a keep, deepen, fold, park or cut verdict. |
+| [`munger-judge`](skills/strategy-growth/munger-judge/) | Judges a business idea, plan or forecast through Charlie Munger's lens: live data, a verdict with odds, then a fix. |
 | [`community-platform-strategist`](skills/strategy-growth/community-platform-strategist/) | Market intelligence and strategy for white-label, creator-economy and enterprise community platforms. |
 | [`engagement-loop-architect`](skills/strategy-growth/engagement-loop-architect/) | Designs retention and habit loops for consumer apps, and audits them for dark patterns and regulatory risk. |
 
 ### Research & Learning
 
-Getting better answers and learning faster: master-pattern research, expert prompting, Reddit evidence, exam answer-writing and turning software into readable specs. · [`skills/research-learning/`](skills/research-learning/)
+Getting better answers and learning faster: master-pattern research, the core ideas of a field, expert prompting, Reddit evidence, exam answer-writing and turning software into readable specs. · [`skills/research-learning/`](skills/research-learning/)
 
 | Skill | What it does |
 | --- | --- |
 | [`master`](skills/research-learning/master/) | Finds the proven masters of any field, extracts the patterns they share and applies them to your goal. |
+| [`f-pillars`](skills/research-learning/f-pillars/) | Finds the few big ideas that hold up any field, with a short shelf of checked books, lectures and articles to learn them. |
 | [`world-builder`](skills/research-learning/world-builder/) | Rewrites a question into a "world-built" prompt that draws expert-native answers out of an LLM. |
 | [`gemini-reddit`](skills/research-learning/gemini-reddit/) | Brings Reddit's lived-experience evidence into research by routing it through Gemini Deep Research. |
 | [`binary-to-spec`](skills/research-learning/binary-to-spec/) | Turns a compiled program or recorded web app you may lawfully analyse into an evidence-backed, readable spec. |
@@ -181,6 +207,17 @@ cp -R master-skills/skills/product-design/mobile-design-mind ~/.claude/skills/
 ```
 
 To share a skill with everyone working on a project, copy it into that project's `.claude/skills/` folder and commit it.
+
+### Agents on their own
+
+The plugins already include their agents. If you installed the skills another way, copy the agent files into your personal agents folder and start a new session:
+
+```bash
+mkdir -p ~/.claude/agents
+cp master-skills/subagents/*.md ~/.claude/agents/
+```
+
+An agent can only load skills you have installed. Without them it says so and works from its own judgment.
 
 ### Claude apps (claude.ai and desktop)
 
@@ -238,6 +275,7 @@ master-skills/
 │   ├── content-writing/
 │   ├── strategy-growth/
 │   └── research-learning/
+├── subagents/                # Claude Code agents, each grouping related skills
 ├── llms.txt                  # machine-readable index for AI agents
 ├── AGENTS.md                 # guide for AI agents working in this repo
 ├── CONTRIBUTING.md

@@ -7,6 +7,7 @@ Designing, critiquing and auditing app and web interfaces: mobile UX, interface 
 | [`mobile-design-mind`](./mobile-design-mind/) | Critiques and guides mobile screens, flows and information architecture through the lenses of 13 product-design masters. |
 | [`core-loop-mobile`](./core-loop-mobile/) | Audits, redesigns or designs content-heavy mobile apps against the 10-pillar Core-Loop Framework. |
 | [`design-transformer`](./design-transformer/) | Turns generic, AI-looking apps and sites into clean, native-feeling UI, backed by PRODUCT.md and DESIGN.md context files. |
+| [`five-lens-ui`](./five-lens-ui/) | Audits or redesigns iOS and Android screens through five craft lenses: hierarchy, 8-point spacing, type scale, light and glass. |
 | [`visual-first-ui`](./visual-first-ui/) | Designs screens that communicate through components, icons, colour and state instead of paragraphs of copy. |
 | [`empty-state-architect`](./empty-state-architect/) | Designs every empty, first-run, loading, error and offline state so a product never looks dead on day one. |
 | [`habit-harness`](./habit-harness/) | Checks designs against the digital conventions users already know (Jakob's Law), with platform and regional variants. |
