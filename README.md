@@ -6,7 +6,7 @@ These are my Claude skills for design, branding, ads, writing, strategy and rese
 [![Validate skills](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml)
 
 <p align="center">
-  <img src="assets/banner/banner.jpg" width="100%" alt="Eleven deadpan characters in bold patterned clothes stand in a row: a judge with scales, a gardener with a birdhouse, a sea captain in a giant thumb glove, a man hugging a goose in sunglasses, a ringmaster with a fish and more. Behind them, enormous hand-cut letters on cobalt blue read Nikhil's Creative Agency.">
+  <img src="assets/banner/banner.jpg" width="100%" alt="Eleven deadpan characters in bold patterned clothes stand in a row: a judge with scales, a gardener with a birdhouse, a sea captain in a giant thumb glove, a man hugging a goose in sunglasses, a ringmaster with a fish and more. Behind them, enormous hand-cut letters on cobalt blue read Nikhil's Creative Agency. Labels underneath name them, left to right: Business Judge, Growth Strategist, Product Architect, Mobile UX Designer, UI Designer, Researcher, Design Ops, Brand Designer, Copy Editor, Content Producer, Ad Creative.">
 </p>
 
 <p align="center"><b>Visual Description of all Creative Master Skills</b></p>

@@ -188,6 +188,16 @@ ultra-wide art-fashion magazine poster, eleven deadpan eccentric masters on one 
 
 When a skill is added later, turn it into one pattern or accessory on its agent, add a row here, and run a single edit pass for that person.
 
+## Agent name labels
+
+The labels were added in a second pass on the finished picture. Attach the banner and use:
+
+```text
+Edit the attached banner. Keep every person, object, colour and the big title exactly as they are. Extend the picture downwards with a slim, flat cobalt blue (#1F45C4) strip, about one eighth of the picture's height. In the strip, put one small label in warm-white (#F3EEE3) capitals centred below each person, all the same letter size, long names over two lines. From left to right they read exactly: "BUSINESS JUDGE", "GROWTH STRATEGIST", "PRODUCT ARCHITECT", "MOBILE UX DESIGNER", "UI DESIGNER", "RESEARCHER", "DESIGN OPS", "BRAND DESIGNER", "COPY EDITOR", "CONTENT PRODUCER", "AD CREATIVE". No other text, boxes, icons or outlines.
+```
+
+If an agent is renamed, change its label here, in the picture and in the README's alt text.
+
 ## Where the ideas come from
 
 - **Supplied art direction:** bouclé, giant garments, single bold patterns, sculptural glasses, flat cobalt, and one thing at a surprising scale (here, the goose). One earlier reference carried the handle @entredeux.official, the artist [Entre Deux (Patricia Geagea)](https://www.colageneparis.com/en/artist/entre-deux). The prompt borrows the general look and doesn't name an artist or copy a work.
