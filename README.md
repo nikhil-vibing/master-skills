@@ -1,4 +1,4 @@
-# Creative Master Skills
+# Nikhil's Creative Agency
 
 These are my Claude skills for design, branding, ads, writing, strategy and research. They're free, so take whatever is useful to you.
 
@@ -6,14 +6,14 @@ These are my Claude skills for design, branding, ads, writing, strategy and rese
 [![Validate skills](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/nikhil-vibing/master-skills/actions/workflows/validate.yml)
 
 <p align="center">
-  <img src="assets/banner/banner.jpg" width="100%" alt="A gold-leaf Japanese folding-screen panorama of a city of creative studios. A central library tower unrolls a paper scroll that becomes the road through districts for strategy, brand, product design, workflow, writing and advertising, each filled with small scenes of people at work.">
+  <img src="assets/banner/banner.jpg" width="100%" alt="Eleven deadpan characters in bold patterned clothes stand in a row: a judge with scales, a gardener with a birdhouse, a sea captain in a giant thumb glove, a man hugging a goose in sunglasses, a ringmaster with a fish and more. Behind them, enormous hand-cut letters on cobalt blue read Nikhil's Creative Agency.">
 </p>
 
 <p align="center"><b>Visual Description of all Creative Master Skills</b></p>
 
-<p align="center"><sub>It's done like an old Japanese gold-leaf folding screen, with the roofs taken off so you can see into the workshops. The Hall of Masters is in the middle. Follow the scroll out of it and you'll pass every skill as a small scene of people working.</sub></p>
+<p align="center"><sub>Everyone in the picture is one of the agents, and they're wearing their skills. The goose is there to stop scope creep.</sub></p>
 
-The idea behind them is simple. Find out who is really good at something, work out how they do it, and write that down so Claude can follow it. So there's a skill that critiques a mobile screen the way 13 product designers would, one that works through a logo like Paul Rand, and one that tests a business idea the way Charlie Munger might. The people behind each method are named inside the skill.
+The idea behind the skills is simple. Find out who is really good at something, work out how they do it, and write that down so Claude can follow it. So there's a skill that critiques a mobile screen the way 13 product designers would, one that works through a logo like Paul Rand, and one that tests a business idea the way Charlie Munger might. The people behind each method are named inside the skill.
 
 You can install a whole category without slowing Claude down. It only reads the short description of each skill until you ask for something that needs one.
 
