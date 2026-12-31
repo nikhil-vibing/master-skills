@@ -1,69 +1,69 @@
 # Social preview: image prompt
 
-GitHub shows this image whenever the repository link is shared on X, LinkedIn, Slack, Discord or WhatsApp. Upload it under **Settings → General → Social preview**. GitHub's requirements: PNG, JPG or GIF under 1 MB; 1280×640 displays best.
+`social-preview.jpg` is the picture people see when the repository link is shared on X, LinkedIn, Slack, Discord or WhatsApp. GitHub doesn't read it from this folder. Upload it under **Settings → General → Social preview** (PNG, JPG or GIF under 1 MB; 1280×640 displays best).
 
-**Layout:** the logo and the name are read first, and a thin strip of the banner world shows what's inside.
-- **Left:** the gold folding-screen **M** (the logo).
-- **Right:** the name, one line on what it is, and the categories.
-- **Bottom:** a slim gold-leaf strip of the banner's city of creative workshops.
-- **Ground:** black lacquer with a thin vermilion rim, the same as the logo.
+**The idea:** the goose from the README banner is the star. It's gigantic, and three of the team stand beside it as if that's normal. The card shows three people and not all eleven, because it's usually seen at phone size.
 
-**Safe zone:** keep the logo and text about 100px from every edge, because platforms crop the borders slightly differently.
+## Prompt
 
----
-
-## Prompt (GPT Image 2, first choice)
+Attach `assets/banner/banner.jpg` first and `assets/banner/title-reference.jpg` second.
 
 ```text
-Create a 2:1 social preview card for an open-source project called Creative Master Skills. It must read clearly as a small thumbnail in a social feed.
+Create a 2:1 social preview card, a bold art-fashion poster that reads instantly as a small thumbnail.
 
-LAYOUT
-The whole card is deep, flat black urushi lacquer (#15120F), with one thin vermilion line (#C7432F) running around it, set in from the edge. Keep the logo and all text at least 100 pixels from every edge.
+ATTACHED IMAGES
+- Image 1 is the style and the cast. Match its hyper-real gouache painting, thick textured clothes, hard light and flat cobalt background. Do not copy its layout or its small name labels.
+- Image 2 is the lettering. Match its sharp, uneven, hand-cut paper letter shapes and its warm-white printed grain.
 
-LOGO, LEFT
-On the left, about 45% of the card's height and vertically centred in the space above the bottom strip, is the project's logo: a large capital M built from a Japanese gold-leaf folding screen. Its four strokes are four panels standing open in a zigzag: the outer two are straight vertical legs, and the inner two are diagonals meeting in a sharp point at the bottom centre. Each panel is burnished gold leaf inside a thin black-lacquer frame, the two diagonal panels are a slightly deeper gold so the M looks folded, and faint embossed Genji clouds run across all four panels.
+BACKGROUND
+One flat field of deep cobalt blue (#1F45C4) with fine paper grain, edge to edge. Nothing else: no green, no hills, no floor.
 
-TEXT, RIGHT
-To the right of the logo, left-aligned, three lines:
-1. The title "Creative Master Skills", large, in an elegant high-contrast Japanese Mincho-style serif, warm ivory-gold (#EFE3C2).
-2. Beneath it, smaller, in the same typeface in soft ivory: "Agent Skills for Claude, built on the methods of proven masters"
-3. Beneath that, in small, widely spaced capitals in muted gold: "PRODUCT · WORKFLOW · BRAND · ADVERTISING · CONTENT · STRATEGY · RESEARCH"
+TITLE, LEFT 58% OF THE CARD
+Gigantic hand-cut capitals in warm white (#F3EEE3), stacked in three tightly packed, left-aligned lines:
+"NIKHIL'S"
+"CREATIVE"
+"AGENCY"
+All three lines are the same width, so "AGENCY" is the tallest. The title fills the upper three-quarters of the card's height. Nothing overlaps it.
 
-PANORAMA STRIP, BOTTOM
-Along the bottom of the card, inside the vermilion rim, runs a slim band about a quarter of the card's height: a miniature gold-leaf folding-screen panorama of a city of creative workshops seen from above, in the Momoyama style. Scalloped gold clouds divide it into small districts, and roofs are lifted off to show tiny figures at work: printers pulling woodblock prints, artisans holding phones, a storyteller showing picture cards, painted theatre signboards, and boats at a merchants' quay. At the centre stands a five-roofed library tower beside a small vermilion arched bridge, over a blue river (#2E4F8F) that runs the length of the band. The strip is quieter than the logo and the text: fine detail, low contrast, a texture of activity.
+TAGLINE
+Directly under the title, one line of small, simple hand-cut capitals in warm white, as wide as the title, straight and easy to read:
+"CLAUDE SKILLS FOR DESIGN, BRANDS, ADS & WORDS"
 
-STYLE
-Flat, graphic and refined, like Japanese lacquerware and folding-screen painting: hard edges, mineral colours, two tones of gold, no photographic lighting. Strong contrast: gold and ivory on black.
+THE GOOSE, RIGHT 38% OF THE CARD
+One enormous white goose in narrow red sunglasses, almost as tall as the card, with an orange beak and thick, layered painted feathers. It stands upright, faces left towards the title and looks extremely strict. The bottom edge crops its body.
+
+THE TEAM
+Three people from Image 1 stand in front of the goose, cropped at the waist by the bottom edge. They only reach its chest, so the goose looks absurdly large. From left to right:
+1. The sea captain in the dark green coat and carousel hat.
+2. The tall woman in the pleated orange robe and white collar.
+3. The person with the shaved head, round gold glasses and fluffy pink coat.
+Keep their faces and clothes as in Image 1. Hands down, no objects. They are deadpan and slightly bored, as if the goose is perfectly normal. Leave clear gaps between their heads.
+
+SAFE AREA
+Keep all letters, all faces and the goose's whole head at least 8% away from every edge. Keep the bottom 18% of the card free of text, because apps place a caption there.
+
+LIGHT AND COLOUR
+One hard sun from the upper left, with crisp shadows on the figures only. Large, flat areas of cobalt, warm white, forest green, hot orange and candy pink, with small touches of red and brass.
 
 KEEP OUT
-No other text, numbers, logos or watermarks. Spell every word exactly as written above. No Mount Fuji, torii gate, cherry blossom, great wave or rising sun. No 3D render, glossy highlights, gradients, drop shadows, glow or mockup.
+No other text, numbers or logos. No gold leaf, black lacquer, temples or border. No outlines, sticker edges, cartoon look, smiles, extra people, extra animals, gradients, glow, blur or watermark.
 ```
-
-**Art-only version (to set the text yourself):** replace the TEXT section with "Leave the right side of the card above the strip as calm, empty black lacquer for text to be added later."
-
----
 
 ## Run settings
 
-| Model | Setting | Notes |
-|---|---|---|
-| GPT Image 2 | `1280x640`, quality `high` | Native 2:1, and the most reliable at rendering text. First choice. |
-| Nano Banana Pro / Nano Banana 2 | `16:9`, then crop to 2:1 | No 2:1 option. Use the art-only version and add the text afterwards. |
+| Model | Setting |
+| --- | --- |
+| GPT-Image-2.6 Sunburst | `2560x1280`, quality `high` |
+| Nano Banana 3 | `16:9`, then crop to 2:1. Add: "Leave extra plain blue at the top and bottom for cropping." |
 
-**For consistency, attach references.** Upload your final logo image and `assets/banner/banner.jpg`, then add this to the prompt: "Use the first image exactly as the logo. Use the second image as the style for the bottom strip."
+## Quick fixes
 
-**Export:** a JPEG at 1280×640, quality about 85, stays well under GitHub's 1 MB limit.
-
-## If you set the text yourself
-
-| Line | Font (Google Fonts, free) | Size at 1280×640 | Colour |
-|---|---|---|---|
-| Creative Master Skills | Shippori Mincho B1, bold | 64–72px | `#EFE3C2` |
-| Agent Skills for Claude, built on the methods of proven masters | Shippori Mincho, regular | 26–28px | `#E8DFC9` |
-| PRODUCT · WORKFLOW · BRAND · ... | Shippori Mincho, medium, letter-spaced | 15–16px | `#B8975A` |
+- **Too crowded:** "Remove the three people. Keep only the goose, and make it larger."
+- **Misspelled word:** "Change only the lettering. It must read exactly: [text]. Keep everything else the same."
 
 ## Checks
 
-- **Thumbnail test:** shrink it to about 400px wide. The M and "Creative Master Skills" must still be readable; the strip can blur into texture.
-- **Spelling:** check every word. Image models sometimes drop or swap letters.
-- **No counts:** the card never says how many skills there are.
+- Shrink it to about 400px wide. The title must still be readable and the goose easy to spot.
+- Check the spelling of every word.
+- Never say how many skills there are.
+- Export as a JPEG at 1280×640, under 1 MB.
