@@ -103,6 +103,7 @@ Claude Code subagents. Each one groups related skills and loads the right one fo
 ## Optional
 
 - [README](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/README.md): overview, installation and usage
+- [Long-running agents](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/docs/long-running-agents.md): how to group skills into independent agents with different roles
 - [Contributing guide](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/CONTRIBUTING.md): how to add or improve a skill
 - [Agent guide](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/AGENTS.md): instructions for AI agents working in this repository
 - [License](https://raw.githubusercontent.com/nikhil-vibing/master-skills/main/LICENSE): MIT License

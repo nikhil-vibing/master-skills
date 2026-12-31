@@ -186,6 +186,7 @@ def build_llms(cats: list[dict], agents: list[dict]) -> str:
         "## Optional",
         "",
         f"- [README]({RAW}/README.md): overview, installation and usage",
+        f"- [Long-running agents]({RAW}/docs/long-running-agents.md): how to group skills into independent agents with different roles",
         f"- [Contributing guide]({RAW}/CONTRIBUTING.md): how to add or improve a skill",
         f"- [Agent guide]({RAW}/AGENTS.md): instructions for AI agents working in this repository",
         f"- [License]({RAW}/LICENSE): MIT License",
