@@ -32,9 +32,34 @@ That gives you the product design skills, plus the agents that use them. Then ju
 Use the mobile-ux-designer agent to audit the onboarding flow in ./screens
 ```
 
+Not on Claude Code, or only want one skill? This works in most coding agents, Cursor and Codex included:
+
+```bash
+npx skills add nikhil-vibing/master-skills --skill design-transformer
+```
+
 On claude.ai or the desktop app it works a bit differently, [see below](#claude-apps-claudeai-and-desktop).
 
 And if you end up using these, a star helps other people find the repo.
+
+## Say it in your own words
+
+You don't need to know any design terms. Say what's bugging you, the way you'd say it to a friend. If Claude doesn't pick up the right skill by itself, name it.
+
+| If you'd say | Ask for |
+| --- | --- |
+| "Make my website look less AI", or less vibe coded | [`design-transformer`](skills/product-design/design-transformer/) |
+| "It looks cheap", "it looks outdated", "make it more professional" | [`design-transformer`](skills/product-design/design-transformer/) |
+| "Make it cleaner", "there's too much going on" | [`design-transformer`](skills/product-design/design-transformer/) |
+| "Make it premium", "it's boring", "make it pop" | [`art-director`](skills/brand-identity/art-director/) for the direction, then `design-transformer` to build it |
+| "Show me a few options, I'll know it when I see it" | [`eve-prototypes`](skills/design-workflow/eve-prototypes/) |
+| "People get confused", "make it easy to use" | [`habit-harness`](skills/product-design/habit-harness/) |
+| "Make my app look better" | [`five-lens-ui`](skills/product-design/five-lens-ui/) |
+| "Our logo looks amateur", "the brand doesn't feel like us" | [`brand-builder-v2`](skills/brand-identity/brand-builder-v2/) |
+| "I get visitors but no sales" | [`copywriter`](skills/content-writing/copywriter/) |
+| "This sounds like ChatGPT wrote it" | [`humanize-text`](skills/content-writing/humanize-text/) |
+
+It helps to add one site you like and the thing that annoys you most about yours. "Premium" means something different to everyone.
 
 ## What is a skill?
 
